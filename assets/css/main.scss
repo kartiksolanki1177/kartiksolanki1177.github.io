@@ -92,3 +92,173 @@
   }
 }
 
+
+/* ==========================================================================
+   Nano-energy style theme: dark teal header, banner homepage, serif text,
+   dark green footer
+   ========================================================================== */
+$kh-teal: #0f3b40;
+$kh-green: #374737;
+$kh-head-font: "Roboto Serif", Georgia, serif;
+$kh-text-font: "PT Serif", Georgia, serif;
+
+/* Header bar */
+.masthead {
+  background: $kh-teal;
+  &::after { background: transparent; }
+}
+.masthead__menu-item,
+.greedy-nav {
+  background: $kh-teal;
+}
+.greedy-nav a,
+.greedy-nav .visible-links a,
+.masthead__menu-item a,
+#theme-toggle a {
+  color: #f2f2f2 !important;
+}
+.greedy-nav .visible-links a:before { background: #ffffff; }
+.masthead__menu-item.selected a,
+.masthead__menu-item.selected a:hover {
+  color: #ffffff !important;
+  border-bottom-color: #ffffff;
+}
+.greedy-nav button { background: $kh-teal; }
+.greedy-nav .navicon,
+.greedy-nav .navicon:before,
+.greedy-nav .navicon:after { background: #ffffff; }
+.greedy-nav .hidden-links { background: $kh-teal; }
+.greedy-nav .hidden-links a { color: #f2f2f2 !important; }
+
+/* Typography */
+.page__content,
+.page__content p,
+.page__content li,
+.archive,
+.archive p {
+  font-family: $kh-text-font;
+}
+.page__title,
+.page__content h1, .page__content h2, .page__content h3,
+.archive__subtitle, .archive__item-title,
+.kh-hero__title {
+  font-family: $kh-head-font;
+  font-weight: 500;
+}
+
+/* Homepage banner */
+.kh-hero {
+  background-color: $kh-teal;
+  background-size: cover;
+  background-position: center;
+  color: #f9f9f9;
+  text-align: center;
+  padding: 5.5em 1em 5em;
+}
+.kh-hero__inner { max-width: 60em; margin: 0 auto; }
+.kh-hero__title {
+  color: #f9f9f9;
+  font-size: 3.6em;
+  line-height: 1.15;
+  margin: 0;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+}
+.kh-hero__subtitle {
+  font-family: $kh-text-font;
+  font-size: 1.25em;
+  margin: 0.6em 0 0;
+  color: #dbeff1;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.5);
+}
+
+/* Grey band with photo, affiliation and icons */
+.kh-band {
+  background: rgba(128, 128, 128, 0.12);
+  padding: 2em 1em;
+}
+.kh-band__inner {
+  max-width: 56em;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 2em;
+}
+.kh-band__photo {
+  width: 150px;
+  height: auto;
+  flex-shrink: 0;
+  border-radius: 0;
+}
+.kh-band__affil {
+  font-family: $kh-text-font;
+  font-size: 1.05em;
+  margin: 0 0 0.9em;
+}
+.kh-band__icons {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6em;
+  li { margin: 0; }
+  a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.4em;
+    height: 2.4em;
+    border: 2px solid var(--global-text-color);
+    border-radius: 50%;
+    color: var(--global-text-color);
+    text-decoration: none;
+    font-size: 1em;
+    transition: background 0.2s, color 0.2s;
+    &:hover { background: var(--global-text-color); color: var(--global-bg-color); }
+  }
+}
+
+/* Homepage body: full width, justified serif text */
+.kh-main { margin-top: 2.5em; }
+.kh-page {
+  max-width: 56em;
+  margin: 0 auto;
+  .page__content p { text-align: justify; }
+}
+
+/* Footer */
+.page__footer {
+  background: $kh-green;
+  color: #f2f2f2;
+  a { color: #f2f2f2; }
+}
+.kh-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1em;
+  font-family: $kh-text-font;
+  font-size: 0.85em;
+  line-height: 1.5;
+  padding-bottom: 0.8em;
+}
+.kh-footer__links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2em;
+  height: 2em;
+  margin-left: 0.4em;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.15);
+  text-decoration: none;
+}
+.page__footer-copyright { color: #d9dfd9; }
+
+@media (max-width: 700px) {
+  .kh-hero { padding: 3.5em 1em 3em; }
+  .kh-hero__title { font-size: 2.4em; }
+  .kh-band__inner { flex-direction: column; text-align: center; gap: 1.2em; }
+  .kh-band__icons { justify-content: center; }
+}

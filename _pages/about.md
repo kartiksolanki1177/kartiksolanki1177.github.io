@@ -1,7 +1,11 @@
 ---
 permalink: /
 title: "Kartik Solanki"
-author_profile: true
+layout: home
+author_profile: false
+hero_title: "Kartik Solanki"
+hero_subtitle: "Battery and energy-storage materials research"
+affiliation: 'MSc Physics, Department of Physics, <a href="https://www.iitjammu.ac.in/">Indian Institute of Technology Jammu</a>, Jammu, India'
 redirect_from: 
   - /about/
   - /about.html

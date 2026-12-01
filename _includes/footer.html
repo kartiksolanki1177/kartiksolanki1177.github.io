@@ -1,5 +1,19 @@
 {% include base_path %}
 
+<div class="kh-footer">
+  <div class="kh-footer__address">
+    <strong>Kartik Solanki</strong><br>
+    Department of Physics, Indian Institute of Technology Jammu<br>
+    Jagti, NH-44, PO Nagrota, Jammu 181221, J&amp;K, India
+  </div>
+  <div class="kh-footer__links">
+    {% if site.author.email %}<a href="mailto:{{ site.author.email }}" aria-label="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a>{% endif %}
+    {% if site.author.googlescholar %}<a href="{{ site.author.googlescholar }}" aria-label="Google Scholar"><i class="ai ai-google-scholar" aria-hidden="true"></i></a>{% endif %}
+    {% if site.author.orcid %}<a href="{{ site.author.orcid }}" aria-label="ORCID"><i class="ai ai-orcid" aria-hidden="true"></i></a>{% endif %}
+    {% if site.author.linkedin %}<a href="https://www.linkedin.com/in/{{ site.author.linkedin }}" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>{% endif %}
+  </div>
+</div>
+
 <div class="page__footer-copyright">
   &copy; {{ site.time | date: '%Y' }} Kartik Solanki
 </div>

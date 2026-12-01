@@ -1,0 +1,39 @@
+---
+layout: default
+---
+
+{% include base_path %}
+{% assign author = site.author %}
+
+<div class="kh-hero" style="background-image: url('{{ base_path }}/images/{{ page.hero_image | default: 'hero.jpg' }}');">
+  <div class="kh-hero__inner">
+    <h1 class="kh-hero__title">{{ page.hero_title | default: site.title }}</h1>
+    {% if page.hero_subtitle %}<p class="kh-hero__subtitle">{{ page.hero_subtitle }}</p>{% endif %}
+  </div>
+</div>
+
+<div class="kh-band">
+  <div class="kh-band__inner">
+    <img class="kh-band__photo" src="{{ base_path }}/images/{{ author.avatar }}" alt="{{ author.name }}">
+    <div class="kh-band__text">
+      <p class="kh-band__affil">{{ page.affiliation }}</p>
+      <ul class="kh-band__icons">
+        {% if author.email %}<li><a href="mailto:{{ author.email }}" title="Email" aria-label="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a></li>{% endif %}
+        {% if author.googlescholar %}<li><a href="{{ author.googlescholar }}" title="Google Scholar" aria-label="Google Scholar"><i class="ai ai-google-scholar" aria-hidden="true"></i></a></li>{% endif %}
+        {% if author.orcid %}<li><a href="{{ author.orcid }}" title="ORCID" aria-label="ORCID"><i class="ai ai-orcid" aria-hidden="true"></i></a></li>{% endif %}
+        {% if author.researchgate %}<li><a href="{{ author.researchgate }}" title="ResearchGate" aria-label="ResearchGate"><i class="ai ai-researchgate" aria-hidden="true"></i></a></li>{% endif %}
+        {% if author.github %}<li><a href="https://github.com/{{ author.github }}" title="GitHub" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a></li>{% endif %}
+        {% if author.linkedin %}<li><a href="https://www.linkedin.com/in/{{ author.linkedin }}" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a></li>{% endif %}
+        {% if author.employer_url %}<li><a href="{{ author.employer_url }}" title="{{ author.employer }}" aria-label="{{ author.employer }}"><i class="fas fa-globe" aria-hidden="true"></i></a></li>{% endif %}
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div id="main" role="main" class="kh-main">
+  <article class="kh-page" itemscope itemtype="http://schema.org/Person">
+    <section class="page__content" itemprop="text">
+      {{ content }}
+    </section>
+  </article>
+</div>
