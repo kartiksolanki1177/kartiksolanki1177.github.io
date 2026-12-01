@@ -11,35 +11,29 @@ redirect_from:
 
 Education
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+* **MSc Physics**, Indian Institute of Technology Jammu, 2026–2028 (ongoing)
+* **BSc (Hons.) Physics**, Deenbandhu Chhotu Ram University of Science and Technology (DCRUST), Murthal, 2023–2026
 
-Work experience
+Research experience
 ======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+* **Summer 2026: Research intern**, Ashoka University
+  * Magnetic CoFe nanowires: electrodeposition, FESEM and VSM characterisation
+  * Supervisor: Prof. Susmita Saha
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+* **2024–2026: Undergraduate researcher**, Material Research Laboratory, DCRUST Murthal
+  * Spinel ferrites and ferrite–MWCNT nanocomposites by chemical co-precipitation, for dielectric, photocatalytic and supercapacitor applications
+  * Supervisor: Prof. Ashok Kumar
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
+Awards
+======
+* **First Prize**, National Competition for Innovative Experiments in Physics (NCIEP), IAPT Convention, 2026
+* **Third Prize**, National Competition for Innovative Experiments in Physics (NCIEP), IAPT Convention, 2024
+
 Skills
 ======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+* **Synthesis:** chemical co-precipitation, ultrasonication-assisted nanocomposite preparation, electrodeposition
+* **Characterisation:** FESEM, VSM
+* **Computing:** Python (matplotlib), Google Colab
 
 Publications
 ======
@@ -47,18 +41,8 @@ Publications
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
   
-Talks
+Talks and presentations
 ======
   <ul>{% for post in site.talks reversed %}
     {% include archive-single-talk-cv.html  %}
   {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
