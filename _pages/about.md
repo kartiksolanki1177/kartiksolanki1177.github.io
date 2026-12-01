@@ -33,5 +33,6 @@ Awards
 News
 ------
 * **Dec 2026:** Presenting at [SET-2026](/talks/), IIT Kharagpur
+* **Nov 2026:** Paper on Co–Cu ferrite/CNT nanocomposites for energy storage and photocatalysis published in *Optical Materials* ([details](/publications/))
 * **Jul 2026:** Paper on Mn–Zn ferrite/MWCNT nanocomposites published in *Ceramics International* ([details](/publications/))
 * **2026:** Started MSc Physics at IIT Jammu
