@@ -15,5 +15,15 @@
 </div>
 
 <div class="page__footer-copyright">
-  &copy; {{ site.time | date: '%Y' }} Kartik Solanki
+  &copy; {{ site.time | date: '%Y' }} Kartik Solanki<span id="visitor-count"></span>
 </div>
+<script>
+  fetch('https://kartiksolanki.goatcounter.com/counter/TOTAL.json')
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) {
+      if (d && d.count) {
+        document.getElementById('visitor-count').textContent = ' \u00b7 ' + d.count + ' visits';
+      }
+    })
+    .catch(function () {});
+</script>
