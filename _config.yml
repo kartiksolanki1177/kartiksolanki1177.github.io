@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Kartik Solanki"
 title_separator          : "-"
 name                     : &name "Kartik Solanki"
-description              : &description "Kartik Solanki, physics graduate student at IIT Jammu and founder and president of the ECS IIT Jammu Student Chapter, researching electrode materials for batteries and supercapacitors."   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Kartik Solanki, physics graduate student at IIT Jammu, researching electrode materials for batteries and supercapacitors."   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://kartiksolanki.com # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -26,7 +26,7 @@ author:
   avatar           : "kartiksolanki.jpg"
   name             : "Kartik Solanki"
   pronouns         : # example: "she/her"  
-  bio              : "Battery Researcher · Founder and President, ECS IIT Jammu Student Chapter"
+  bio              : "Battery Researcher"
   location         : "Jammu, India"
   employer         : "Indian Institute of Technology Jammu"
   employer_url     : "https://www.iitjammu.ac.in/"
