@@ -2,12 +2,12 @@
 permalink: /
 title: "Kartik Solanki"
 seo_title: "Kartik Solanki – Battery Materials Research, IIT Jammu"
-description: "Kartik Solanki is a physics graduate student at IIT Jammu researching electrode materials for batteries and supercapacitors, with publications in Ceramics International and Optical Materials."
+description: "Kartik Solanki is a physics graduate student at IIT Jammu and founder and president of The Electrochemical Society (ECS) IIT Jammu Student Chapter. He researches electrode materials for batteries and supercapacitors, with publications in Ceramics International and Optical Materials."
 layout: home
 author_profile: false
 hero_title: "Kartik Solanki"
 hero_subtitle: "Battery and energy-storage materials research"
-affiliation: 'Graduate Student, Department of Physics, <a href="https://www.iitjammu.ac.in/">Indian Institute of Technology Jammu</a>, Jammu, India'
+affiliation: 'Graduate Student, Department of Physics, <a href="https://www.iitjammu.ac.in/">Indian Institute of Technology Jammu</a>, Jammu, India<br>Founder and President, The Electrochemical Society (ECS) IIT Jammu Student Chapter'
 redirect_from: 
   - /about/
   - /about.html
