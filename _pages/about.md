@@ -17,6 +17,8 @@ I'm **Kartik Solanki**, a physics graduate student at the **Indian Institute of 
 
 As an undergraduate physics major at DCRUST Murthal, I worked in Prof. Ashok Kumar's Material Research Laboratory, synthesising spinel ferrites and ferrite–carbon nanotube nanocomposites by chemical co-precipitation. This work has been published in *Ceramics International* and *Optical Materials*. In summer 2026, I worked with Prof. Susmita Saha at Ashoka University, growing CoFe nanowires by electrodeposition and characterising them with FESEM and VSM.
 
+I'm also the founder and president of **The Electrochemical Society (ECS) IIT Jammu Student Chapter**.
+
 I plan to pursue a PhD in battery and energy-storage materials.
 
 Research interests
@@ -30,6 +32,10 @@ Education
 ------
 * **Graduate student, Physics (MSc)**, Indian Institute of Technology Jammu, 2026–2028 (ongoing)
 * **Undergraduate, Physics major (BSc Hons.)**, Deenbandhu Chhotu Ram University of Science and Technology (DCRUST), Murthal, 2023–2026
+
+Leadership
+------
+* **Founder and President**, The Electrochemical Society (ECS) IIT Jammu Student Chapter, 2026–present
 
 Awards
 ------

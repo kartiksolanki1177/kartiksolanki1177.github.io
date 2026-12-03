@@ -24,6 +24,10 @@ Research experience
   * Spinel ferrites and ferrite–MWCNT nanocomposites by chemical co-precipitation, for dielectric, photocatalytic and supercapacitor applications
   * Supervisor: Prof. Ashok Kumar
 
+Leadership
+======
+* **Founder and President**, The Electrochemical Society (ECS) IIT Jammu Student Chapter, 2026–present
+
 Awards
 ======
 * **First Prize**, National Competition for Innovative Experiments in Physics (NCIEP), IAPT Convention, 2026
