@@ -7,7 +7,7 @@ collection: portfolio
 **Where:** Material Research Laboratory, DCRUST Murthal, from January 2024  
 **Supervisor:** Prof. Ashok Kumar
 
-During my BSc, I synthesised spinel ferrite nanoparticles and their nanocomposites with multi-walled carbon nanotubes (MWCNTs).
+As an undergraduate physics major, I synthesised spinel ferrite nanoparticles and their nanocomposites with multi-walled carbon nanotubes (MWCNTs).
 
 * Synthesis by **chemical co-precipitation**, with MWCNTs dispersed into the ferrite by **ultrasonication**.
 * Materials studied for dielectric, photocatalytic and supercapacitor applications.

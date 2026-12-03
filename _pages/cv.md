@@ -11,8 +11,8 @@ redirect_from:
 
 Education
 ======
-* **MSc Physics**, Indian Institute of Technology Jammu, 2026–2028 (ongoing)
-* **BSc (Hons.) Physics**, Deenbandhu Chhotu Ram University of Science and Technology (DCRUST), Murthal, 2023–2026
+* **Graduate student, Physics (MSc)**, Indian Institute of Technology Jammu, 2026–2028 (ongoing)
+* **Undergraduate, Physics major (BSc Hons.)**, Deenbandhu Chhotu Ram University of Science and Technology (DCRUST), Murthal, 2023–2026
 
 Research experience
 ======
