@@ -16,14 +16,14 @@ Electrochemical energy storage: electrode materials for batteries and supercapac
 
 * Co<sub>0.5</sub>Cu<sub>0.5</sub>Fe<sub>2</sub>O<sub>4</sub>/MWCNT nanocomposites (5–15 wt% CNT) made by co-precipitation and controlled ultrasonication; studied by XRD, FTIR, HRTEM/SAED, VSM, cyclic voltammetry and UV–Vis.
 * The conductive CNT network raised the specific capacitance from 161.7 to **437.4 F g<sup>−1</sup>** (10 mV s<sup>−1</sup>, 6 M KOH), through combined pseudocapacitive and double-layer charge storage.
-* My role: data curation. Published in [*Optical Materials* 182, 118658 (2027)](https://doi.org/10.1016/j.optmat.2026.118658).
+* Published in [*Optical Materials* 182, 118658 (2027)](https://doi.org/10.1016/j.optmat.2026.118658).
 
 ### Mn–Zn ferrite/MWCNT nanocomposites: structural and dielectric properties
 *Nano Research Laboratory, DCRUST, Murthal · PI: Prof. Ashok Kumar · Jun 2025 – 2026*
 
 * Mn<sub>0.7</sub>Zn<sub>0.3</sub>Fe<sub>2</sub>O<sub>4</sub>/MWCNT nanocomposites made by surfactant-assisted co-precipitation and ultrasonication.
 * Crystallite size fell from 8.22 to 7.45 nm, and the dielectric constant increased through Maxwell–Wagner interfacial polarisation from the conductive CNT network.
-* My role: methodology. Published in [*Ceramics International* 52, 45023–45035 (2026)](https://doi.org/10.1016/j.ceramint.2026.07.376).
+* Published in [*Ceramics International* 52, 45023–45035 (2026)](https://doi.org/10.1016/j.ceramint.2026.07.376).
 
 ### Template-assisted electrodeposition of magnetic CoFe nanowires
 *[Complex Magnetic Characterization Lab](https://susmitamagnonics.weebly.com/), Ashoka University, Sonipat · PI: [Prof. Susmita Saha](https://www.ashoka.edu.in/profile/susmita-saha/) ([Google Scholar](https://scholar.google.com/citations?user=tdt8h_oAAAAJ&hl=en)) · Summer 2026*
