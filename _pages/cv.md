@@ -20,7 +20,7 @@ Research experience
   * Magnetic CoFe nanowires: electrodeposition, FESEM and VSM characterisation
   * Supervisor: Prof. Susmita Saha
 
-* **2024–2026: Undergraduate researcher**, Material Research Laboratory, DCRUST Murthal
+* **2025–2026: Undergraduate researcher**, Nano Research Laboratory, DCRUST Murthal
   * Spinel ferrites and ferrite–MWCNT nanocomposites by chemical co-precipitation, for dielectric, photocatalytic and supercapacitor applications
   * Supervisor: Prof. Ashok Kumar
 

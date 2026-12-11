@@ -15,7 +15,7 @@ redirect_from:
 
 I'm **Kartik Solanki**, a physics graduate student at the **Indian Institute of Technology Jammu**, working towards a career in battery research. I'm interested in how electrode materials store charge, and in what it takes to turn a promising material into a cell that lasts.
 
-As an undergraduate physics major at DCRUST Murthal, I worked in Prof. Ashok Kumar's Material Research Laboratory, synthesising spinel ferrites and ferrite–carbon nanotube nanocomposites by chemical co-precipitation. This work has been published in *Ceramics International* and *Optical Materials*. In summer 2026, I worked with Prof. Susmita Saha at Ashoka University, growing CoFe nanowires by electrodeposition and characterising them with FESEM and VSM.
+As an undergraduate physics major at DCRUST Murthal, I worked in Prof. Ashok Kumar's Nano Research Laboratory on spinel ferrite and ferrite–carbon nanotube nanocomposites made by chemical co-precipitation. This work has been published in *Ceramics International* and *Optical Materials*. In summer 2026, I worked with Prof. Susmita Saha at Ashoka University, growing CoFe nanowires by electrodeposition and characterising them with FESEM and VSM.
 
 I plan to pursue a PhD in battery and energy-storage materials.
 

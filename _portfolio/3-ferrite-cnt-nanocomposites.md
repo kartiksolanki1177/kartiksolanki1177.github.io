@@ -4,7 +4,7 @@ excerpt: "Undergraduate research at DCRUST Murthal with Prof. Ashok Kumar: ferri
 collection: portfolio
 ---
 
-**Where:** Material Research Laboratory, DCRUST Murthal, from January 2024  
+**Where:** Nano Research Laboratory, DCRUST Murthal, from January 2025  
 **Supervisor:** Prof. Ashok Kumar
 
 As an undergraduate physics major, I synthesised spinel ferrite nanoparticles and their nanocomposites with multi-walled carbon nanotubes (MWCNTs).
