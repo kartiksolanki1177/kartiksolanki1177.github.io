@@ -18,4 +18,4 @@ Cobalt-engineered copper ferrite (Co<sub>0.5</sub>Cu<sub>0.5</sub>Fe<sub>2</sub>
 
 **My contribution:** data curation.
 
-[Read the paper (DOI: 10.1016/j.optmat.2026.118658)](https://doi.org/10.1016/j.optmat.2026.118658)
+[Read the article (DOI: 10.1016/j.optmat.2026.118658)](https://doi.org/10.1016/j.optmat.2026.118658)

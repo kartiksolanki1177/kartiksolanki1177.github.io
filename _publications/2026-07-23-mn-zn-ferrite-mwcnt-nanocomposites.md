@@ -18,4 +18,4 @@ Mn–Zn ferrite (Mn<sub>0.7</sub>Zn<sub>0.3</sub>Fe<sub>2</sub>O<sub>4</sub>) na
 
 **My contribution:** methodology. Published under my former single name, *Kartik*.
 
-[Read the paper (DOI: 10.1016/j.ceramint.2026.07.376)](https://doi.org/10.1016/j.ceramint.2026.07.376)
+[Read the article (DOI: 10.1016/j.ceramint.2026.07.376)](https://doi.org/10.1016/j.ceramint.2026.07.376)

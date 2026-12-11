@@ -42,7 +42,7 @@ News
 ------
 * **Dec 2026:** Poster at the Platinum Jubilee Conference on Sustainable Energy Technologies ([SET-2026](/talks/)), IIT Kharagpur
 * **Nov 2026:** Awarded Student Membership of The Electrochemical Society (ECS)
-* **Nov 2026:** Paper on Co–Cu ferrite/CNT supercapacitor electrodes published in *Optical Materials* ([details](/publications/))
+* **Nov 2026:** Article on Co–Cu ferrite/CNT supercapacitor electrodes published in *Optical Materials* ([details](/publications/))
 * **Oct 2026:** First Prize at NCIEP-2026 for a modular multi-cell test assembly ([project](/projects/))
-* **Jul 2026:** Paper on Mn–Zn ferrite/MWCNT nanocomposites published in *Ceramics International* ([details](/publications/))
+* **Jul 2026:** Article on Mn–Zn ferrite/MWCNT nanocomposites published in *Ceramics International* ([details](/publications/))
 * **2026:** Started graduate studies in physics at IIT Jammu
