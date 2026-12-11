@@ -7,13 +7,13 @@ layout: home
 author_profile: false
 hero_title: "Kartik Solanki"
 hero_subtitle: "Battery and energy-storage materials research"
-affiliation: 'Graduate Student, Department of Physics, <a href="https://www.iitjammu.ac.in/">Indian Institute of Technology Jammu</a>, Jammu, India'
+affiliation: 'Graduate Student, Department of Physics, Indian Institute of Technology Jammu, Jammu, India'
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-I'm **Kartik Solanki**, a physics graduate student at the **Indian Institute of Technology Jammu**, working towards a career in battery research. I'm interested in how electrode materials store charge, and in what it takes to turn a promising material into a cell that lasts.
+I'm **Kartik Solanki**, a graduate student in the [Department of Physics](https://www.iitjammu.ac.in/physics) at the [Indian Institute of Technology Jammu](https://www.iitjammu.ac.in/), working towards a career in battery research. I'm interested in how electrode materials store charge, and in what it takes to turn a promising material into a cell that lasts.
 
 As an undergraduate physics major at DCRUST Murthal, I worked in Prof. Ashok Kumar's Nano Research Laboratory on spinel ferrite and ferrite–carbon nanotube nanocomposites for supercapacitor electrodes. This work has been published in *Ceramics International* and *Optical Materials*. In summer 2026, I worked with Prof. Susmita Saha at Ashoka University, growing CoFe nanowires by electrodeposition. I also build my own test equipment: my multi-cell test assembly with PC-based data acquisition won First Prize at NCIEP-2026.
 

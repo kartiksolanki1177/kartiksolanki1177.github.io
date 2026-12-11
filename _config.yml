@@ -29,7 +29,7 @@ author:
   bio              : "Battery Researcher"
   location         : "Jammu, India"
   employer         : "Indian Institute of Technology Jammu"
-  employer_url     : "https://www.iitjammu.ac.in/"
+  employer_url     : # not linked beside the photo
   uri              : # URL
   email            : "kartiksolanki1177@gmail.com" 
 
