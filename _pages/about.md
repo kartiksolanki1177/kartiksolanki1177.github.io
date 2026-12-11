@@ -17,7 +17,7 @@ I'm **Kartik Solanki**, a graduate student in the [Department of Physics](https:
 
 As an undergraduate physics major at DCRUST Murthal, I worked in Prof. Ashok Kumar's Nano Research Laboratory on spinel ferrite and ferrite–carbon nanotube nanocomposites for supercapacitor electrodes. This work has been published in *Ceramics International* and *Optical Materials*. In summer 2026, I worked with Prof. Susmita Saha at Ashoka University, growing CoFe nanowires by electrodeposition. I also build my own test equipment: my multi-cell test assembly with PC-based data acquisition won First Prize at NCIEP-2026.
 
-I plan to pursue a PhD in battery and energy-storage materials. See my [research](/research/), [projects](/projects/) and [CV](/cv/).
+See my [research](/research/), [projects](/projects/) and [CV](/cv/).
 
 Research interests
 ------
