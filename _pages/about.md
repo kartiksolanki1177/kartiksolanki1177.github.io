@@ -26,18 +26,6 @@ Research interests
 * Cell fabrication, cycling and degradation
 * Battery testing and instrumentation
 
-Education
-------
-* **M.Sc. Physics**, Indian Institute of Technology Jammu, 2026 – present
-* **B.Sc. (Hons.) Physics**, Deenbandhu Chhotu Ram University of Science and Technology (DCRUST), Murthal, 2023 – 2026
-
-Honours and awards
-------
-* **First Prize**, National Competition for Innovative Experiments in Physics (NCIEP-2026), 40th Annual National Convention of IAPT, 2026
-* **Third Prize**, NCIEP-2024, 38th Annual National Convention of IAPT, 2024
-* **First Position**, Paper Presentation, Ashoka Physics Student Symposium, 2024
-* **Best Poster Award**, Physics Poster Presentation Competition, DCRUST, 2024
-
 News
 ------
 * **Dec 2026:** Poster at the Platinum Jubilee Conference on Sustainable Energy Technologies ([SET-2026](/talks/)), IIT Kharagpur
