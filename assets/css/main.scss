@@ -97,8 +97,8 @@
    Nano-energy style theme: dark teal header, banner homepage, serif text,
    dark green footer
    ========================================================================== */
-$kh-teal: #e1f2e2;
-$kh-green: #e1f2e2;
+$kh-teal: #e6f4e7;
+$kh-green: #e6f4e7;
 $kh-head-font: "Roboto Serif", Georgia, serif;
 $kh-text-font: "PT Serif", Georgia, serif;
 
@@ -303,5 +303,5 @@ body, .initial-content, #main { background: #ffffff; }
 .page__content h2 { border-bottom-color: #cfe6d2; }
 .kh-sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .kh-hero { padding: 0; background: #f5fbf5; line-height: 0; }
-.kh-hero__img { width: 100%; height: auto; display: block; }
-@media (max-width: 700px) { .kh-hero__img { height: 260px; object-fit: cover; object-position: 51% center; } }
+.kh-hero__img { width: 100%; height: 250px; object-fit: cover; object-position: 50% 46%; display: block; }
+@media (max-width: 700px) { .kh-hero__img { height: 200px; object-position: 51% 46%; } }
