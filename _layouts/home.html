@@ -15,7 +15,6 @@ layout: default
     <img class="kh-band__photo" src="{{ base_path }}/images/{{ author.avatar }}" alt="{{ author.name }}">
     <div class="kh-band__text">
       <p class="kh-band__name">{{ page.hero_title | default: site.title }}</p>
-      <p class="kh-band__tagline">{{ page.hero_subtitle }}</p>
       <p class="kh-band__affil">{{ page.affiliation }}</p>
       <ul class="kh-band__icons">
         {% if author.email %}<li><a href="mailto:{{ author.email }}" title="Email" aria-label="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a></li>{% endif %}
