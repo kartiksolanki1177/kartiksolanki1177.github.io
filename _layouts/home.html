@@ -7,13 +7,15 @@ layout: default
 
 <div class="kh-hero">
   <h1 class="kh-sr-only">{{ page.hero_title | default: site.title }}</h1>
-  <img class="kh-hero__img" src="{{ base_path }}/images/{{ page.hero_image | default: 'hero-energy.jpg' }}?v=6" alt="{{ page.hero_title | default: site.title }}: {{ page.hero_subtitle }}">
+  <img class="kh-hero__img" src="{{ base_path }}/images/{{ page.hero_image | default: 'hero-energy.jpg' }}?v=7" alt="{{ page.hero_title | default: site.title }}: {{ page.hero_subtitle }}">
 </div>
 
 <div class="kh-band">
   <div class="kh-band__inner">
     <img class="kh-band__photo" src="{{ base_path }}/images/{{ author.avatar }}" alt="{{ author.name }}">
     <div class="kh-band__text">
+      <p class="kh-band__name">{{ page.hero_title | default: site.title }}</p>
+      <p class="kh-band__tagline">{{ page.hero_subtitle }}</p>
       <p class="kh-band__affil">{{ page.affiliation }}</p>
       <ul class="kh-band__icons">
         {% if author.email %}<li><a href="mailto:{{ author.email }}" title="Email" aria-label="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a></li>{% endif %}
