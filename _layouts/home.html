@@ -5,11 +5,9 @@ layout: default
 {% include base_path %}
 {% assign author = site.author %}
 
-<div class="kh-hero" style="background-image: url('{{ base_path }}/images/{{ page.hero_image | default: 'hero.jpg' }}');">
-  <div class="kh-hero__inner">
-    <h1 class="kh-hero__title">{{ page.hero_title | default: site.title }}</h1>
-    {% if page.hero_subtitle %}<p class="kh-hero__subtitle">{{ page.hero_subtitle }}</p>{% endif %}
-  </div>
+<div class="kh-hero">
+  <h1 class="kh-sr-only">{{ page.hero_title | default: site.title }}</h1>
+  <img class="kh-hero__img" src="{{ base_path }}/images/{{ page.hero_image | default: 'hero-energy.jpg' }}?v=4" alt="{{ page.hero_title | default: site.title }}: {{ page.hero_subtitle }}">
 </div>
 
 <div class="kh-band">
