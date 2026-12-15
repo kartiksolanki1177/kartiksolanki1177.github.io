@@ -17,8 +17,8 @@ main:
   - title: "Talks"
     url: /talks/
 
-  - title: "Media"
-    url: /media/
-
   - title: "Blogs"
     url: /blogs/
+
+  - title: "Media"
+    url: /media/
