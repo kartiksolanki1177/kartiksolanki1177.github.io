@@ -63,7 +63,7 @@ A battery electrode looks like a flat black coating, but under an X-ray nano-CT 
 ## Where the voltage comes from
 
 <div class="blog-entry blog-wide" id="energy-diagram">
-<img src="{{ site.baseurl }}/images/blog/energy-diagram.jpg" alt="Electrochemical energy diagram of a battery">
+<img src="{{ site.baseurl }}/images/blog/energy-diagram.jpg?v=2" alt="Electrochemical energy diagram of a battery">
 <div>
 <h3>The electrochemical energy diagram</h3>
 <p>This is the energy-level picture made famous by Goodenough. It shows the electron energy level of each electrode (&mu;<sub>A</sub> for the anode, &mu;<sub>C</sub> for the cathode) and the electrolyte's stability window between its LUMO and HOMO levels. The gap between the two electrode levels is the cell voltage, <em>eV</em><sub>OC</sub>.</p>
