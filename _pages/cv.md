@@ -26,10 +26,10 @@ Research Experience
 ======
 * **Magnetic and Electrochemical Properties of Spinel Ferrite-CNT Nanocomposites for Energy and Environmental Applications**, Jan 2025 – 2026  
   Nano Research Laboratory, DCRUST, Murthal · PI: Prof. Ashok Kumar  
-  Co<sub>0.5</sub>Cu<sub>0.5</sub>Fe<sub>2</sub>O<sub>4</sub>/MWCNT nanocomposites (5–15 wt% CNT). Specific capacitance rose from 161.7 to 437.4 F g<sup>−1</sup>; methylene blue photodegradation rose from 69.3% to 91.3% in 90 min. My role: data curation. Published in *Optical Materials* [1].
+  Co<sub>0.5</sub>Cu<sub>0.5</sub>Fe<sub>2</sub>O<sub>4</sub>/MWCNT nanocomposites (5–15 wt% CNT). Specific capacitance rose from 161.7 to 437.4 F g<sup>−1</sup>; methylene blue photodegradation rose from 69.3% to 91.3% in 90 min. Published in *Optical Materials* [1].
 * **High-performance Mn–Zn Ferrite/MWCNT Nanocomposites with Coupled Dielectric and Photocatalytic Functionalities**, Jan 2025 – 2026  
   Nano Research Laboratory, DCRUST, Murthal · PI: Prof. Ashok Kumar  
-  Mn<sub>0.7</sub>Zn<sub>0.3</sub>Fe<sub>2</sub>O<sub>4</sub>/MWCNT nanocomposites. Crystallite size 8.22 → 7.45 nm; dielectric constant enhanced by interfacial polarisation; methylene blue photodegradation rose from 51.7% to 86.7%. My role: methodology. Published in *Ceramics International* [2].
+  Mn<sub>0.7</sub>Zn<sub>0.3</sub>Fe<sub>2</sub>O<sub>4</sub>/MWCNT nanocomposites. Crystallite size 8.22 → 7.45 nm; dielectric constant enhanced by interfacial polarisation; methylene blue photodegradation rose from 51.7% to 86.7%. Published in *Ceramics International* [2].
 * **Template-Assisted Electrodeposition of Magnetic CoFe Nanowires**, Summer 2026  
   Complex Magnetic Characterization Lab, Ashoka University, Sonipat · PI: Prof. Susmita Saha
 * **Dielectric Properties of PZT Thin Films vs. Temperature and Frequency**, May – Jul 2024  
