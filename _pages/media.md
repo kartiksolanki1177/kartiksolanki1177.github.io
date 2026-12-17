@@ -7,23 +7,6 @@ author_profile: true
 
 Posters and photos from my research and competition projects. Click any image to see it full size.
 
-## Posters
-
-<div class="media-grid">
-  <figure>
-    <a href="/images/media/nciep2026-poster.jpg"><img src="/images/media/nciep2026-poster.jpg" alt="NCIEP-2026 poster"></a>
-    <figcaption><b>NCIEP-2026, First Prize</b><br>Modular Multi-Cell Test Assembly and PC-Based Data Acquisition System for Electrochemical Exergy Storage Studies · <a href="/files/nciep2026-poster.pdf">PDF</a></figcaption>
-  </figure>
-  <figure>
-    <a href="/images/media/barkhausen-poster.jpg"><img src="/images/media/barkhausen-poster.jpg" alt="Barkhausen effect poster"></a>
-    <figcaption><b>NCIEP-2024, Third Prize</b><br>Sound of Moving Atoms (Magnetic Domains) – The Barkhausen Effect · <a href="/files/barkhausen-poster.pdf">PDF</a></figcaption>
-  </figure>
-  <figure>
-    <a href="/images/media/pzt-dskc-poster.jpg"><img src="/images/media/pzt-dskc-poster.jpg" alt="PZT thin film poster"></a>
-    <figcaption><b>DSKC Summer Internship, 2024</b><br>Dielectric Properties of PZT Thin Film with Variation in Temperature and Frequency · <a href="/files/pzt-dskc-poster.pdf">PDF</a></figcaption>
-  </figure>
-</div>
-
 ## NCIEP-2026, First Prize: ceremony and press coverage
 
 <div class="media-grid">
@@ -47,6 +30,23 @@ Posters and photos from my research and competition projects. Click any image to
 [LinkedIn (IIT Jammu)](https://www.linkedin.com/posts/iitjammu_kartik-solanki-x-iit-jammu-activity-7534594679158398977-umsQ) ·
 [Facebook (IIT Jammu)](https://www.facebook.com/IITJammuOfficial/posts/turning-an-innovative-idea-into-an-award-winning-experiment-kartik-solanki-a-mas/1767855471795494/) ·
 [X (IIT Jammu)](https://x.com/IITJammu/status/2128826706756767982)
+
+## Posters
+
+<div class="media-grid">
+  <figure>
+    <a href="/images/media/nciep2026-poster.jpg"><img src="/images/media/nciep2026-poster.jpg" alt="NCIEP-2026 poster"></a>
+    <figcaption><b>NCIEP-2026, First Prize</b><br>Modular Multi-Cell Test Assembly and PC-Based Data Acquisition System for Electrochemical Exergy Storage Studies · <a href="/files/nciep2026-poster.pdf">PDF</a></figcaption>
+  </figure>
+  <figure>
+    <a href="/images/media/barkhausen-poster.jpg"><img src="/images/media/barkhausen-poster.jpg" alt="Barkhausen effect poster"></a>
+    <figcaption><b>NCIEP-2024, Third Prize</b><br>Sound of Moving Atoms (Magnetic Domains) – The Barkhausen Effect · <a href="/files/barkhausen-poster.pdf">PDF</a></figcaption>
+  </figure>
+  <figure>
+    <a href="/images/media/pzt-dskc-poster.jpg"><img src="/images/media/pzt-dskc-poster.jpg" alt="PZT thin film poster"></a>
+    <figcaption><b>DSKC Summer Internship, 2024</b><br>Dielectric Properties of PZT Thin Film with Variation in Temperature and Frequency · <a href="/files/pzt-dskc-poster.pdf">PDF</a></figcaption>
+  </figure>
+</div>
 
 ## Photos: Ashoka University internship (Summer 2026)
 
