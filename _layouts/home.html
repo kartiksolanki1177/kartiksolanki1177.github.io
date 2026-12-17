@@ -7,7 +7,9 @@ layout: default
 
 <div class="kh-hero">
   <h1 class="kh-sr-only">{{ page.hero_title | default: site.title }}</h1>
-  <img class="kh-hero__img" src="{{ base_path }}/images/{{ page.hero_image | default: 'hero-energy.jpg' }}?v=7" alt="{{ page.hero_title | default: site.title }}: {{ page.hero_subtitle }}">
+  <a href="{{ base_path }}/blogs/" aria-label="Blogs">
+    <img class="kh-hero__img" src="{{ base_path }}/images/{{ page.hero_image | default: 'hero-energy.jpg' }}?v=7" alt="{{ page.hero_title | default: site.title }}: {{ page.hero_subtitle }}">
+  </a>
 </div>
 
 <div class="kh-band">

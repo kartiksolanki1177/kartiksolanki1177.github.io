@@ -4,6 +4,8 @@ title: "Blogs"
 author_profile: false
 ---
 
+<img class="blog-hero" src="/images/hero-energy.jpg?v=7" alt="Kartik Solanki: battery and energy-storage materials research">
+
 ## Seeing inside a battery electrode
 
 A battery electrode looks like a flat black coating, but under an X-ray nano-CT scanner it turns out to be a crowded, three-dimensional structure. These six images come from one open-access study in *Nature Communications* that scanned a lithium-ion cathode and used the 3D data to build a model of how ions move through it. I chose them because they show, in one sequence, how a real electrode is built and why its internal geometry decides how well a battery performs.
