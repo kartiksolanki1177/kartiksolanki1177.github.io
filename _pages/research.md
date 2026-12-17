@@ -12,7 +12,7 @@ Electrochemical energy storage: electrode materials for batteries and supercapac
 ## Research experience
 
 ### Magnetic and electrochemical properties of spinel ferrite-CNT nanocomposites for energy and environmental applications
-*Nano Research Laboratory, DCRUST, Murthal · PI: [Prof. Ashok Kumar](https://scholar.google.com/citations?user=DF1Nk1IAAAAJ&hl=en&oi=sra) · Jan 2025 – 2026*
+*Nano Research Laboratory, DCRUST, Murthal · PI: [Dr. Ashok Kumar](https://scholar.google.com/citations?user=DF1Nk1IAAAAJ&hl=en&oi=sra) · Jan 2025 – 2026*
 
 * Co<sub>0.5</sub>Cu<sub>0.5</sub>Fe<sub>2</sub>O<sub>4</sub>/MWCNT nanocomposites (5–15 wt% CNT) by co-precipitation and ultrasonication; studied by XRD, FTIR, HRTEM/SAED, VSM, EPR, UV–Vis and cyclic voltammetry.
 * Crystallite size fell from 16.9 to 14.9 nm, with 14–17 nm particles on the CNT network and softer magnetism (M<sub>s</sub> 31.9 to 26.0 emu g<sup>−1</sup>).
@@ -21,7 +21,7 @@ Electrochemical energy storage: electrode materials for batteries and supercapac
 * Published in [*Optical Materials* 182, 118658 (2027)](https://doi.org/10.1016/j.optmat.2026.118658).
 
 ### High-performance Mn–Zn Ferrite/MWCNT nanocomposites with coupled dielectric and photocatalytic functionalities
-*Nano Research Laboratory, DCRUST, Murthal · PI: [Prof. Ashok Kumar](https://scholar.google.com/citations?user=DF1Nk1IAAAAJ&hl=en&oi=sra) · Jan 2025 – 2026*
+*Nano Research Laboratory, DCRUST, Murthal · PI: [Dr. Ashok Kumar](https://scholar.google.com/citations?user=DF1Nk1IAAAAJ&hl=en&oi=sra) · Jan 2025 – 2026*
 
 * Mn<sub>0.7</sub>Zn<sub>0.3</sub>Fe<sub>2</sub>O<sub>4</sub>/MWCNT nanocomposites (5–15 wt% CNT) by surfactant-assisted co-precipitation and ultrasonication; studied by XRD, FTIR, HRTEM, EPR, VSM, UV–Vis and dielectric spectroscopy.
 * Crystallite size fell from 8.22 to 7.45 nm, the band gap widened from 2.27 to 2.95 eV, and the dielectric constant increased through Maxwell–Wagner interfacial polarisation.
@@ -29,13 +29,13 @@ Electrochemical energy storage: electrode materials for batteries and supercapac
 * Published in [*Ceramics International* 52, 45023–45035 (2026)](https://doi.org/10.1016/j.ceramint.2026.07.376).
 
 ### Template-assisted electrodeposition of magnetic CoFe nanowires
-*[Complex Magnetic Characterization Lab](https://susmitamagnonics.weebly.com/), Ashoka University, Sonipat · PI: [Prof. Susmita Saha](https://www.ashoka.edu.in/profile/susmita-saha/) ([Google Scholar](https://scholar.google.com/citations?user=tdt8h_oAAAAJ&hl=en)) · Summer 2026*
+*[Complex Magnetic Characterization Lab](https://susmitamagnonics.weebly.com/), Ashoka University, Sonipat · PI: [Dr. Susmita Saha](https://www.ashoka.edu.in/profile/susmita-saha/) ([Google Scholar](https://scholar.google.com/citations?user=tdt8h_oAAAAJ&hl=en)) · Summer 2026*
 
 * Electrodeposited CoFe nanowires in polycarbonate templates, with the deposition potential set by cyclic voltammetry.
 * Measured a mean diameter of about 136 nm and length of about 1.86 µm (FESEM, ImageJ); confirmed the composition by EDX and the magnetic anisotropy by in-plane and out-of-plane VSM.
 
 ### Dielectric properties of PZT thin films vs. temperature and frequency
-*DSKC Summer Research Intern, Miranda House, University of Delhi · PIs: [M. Tomar](https://scholar.google.com/citations?user=ICuUI3YAAAAJ&hl=en&oi=ao), [R. Gupta](https://scholar.google.com/citations?user=I7LxgecAAAAJ&hl=en&oi=ao) · May – Jul 2024*
+*DSKC Summer Research Intern, Miranda House, University of Delhi · PIs: [Prof. M. Tomar](https://scholar.google.com/citations?user=ICuUI3YAAAAJ&hl=en&oi=ao), [R. Gupta](https://scholar.google.com/citations?user=I7LxgecAAAAJ&hl=en&oi=ao) · May – Jul 2024*
 
 * Characterised pulsed-laser-deposited PZT thin films by impedance spectroscopy (308–523 K) and I–V measurements: dielectric constant 90.07 and tan δ = 0.23 at 373 K and 201 Hz.
 * [Download the poster (PDF)](/files/pzt-dskc-poster.pdf)

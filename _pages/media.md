@@ -79,7 +79,7 @@ Platinum Jubilee Conference on Sustainable Energy Technologies, Department of Ph
 
 ## Photos: Ashoka University internship (Summer 2026)
 
-Summer 2026, Ashoka University internship, Prof. Susmita Saha's lab.
+Summer 2026, Ashoka University internship, Dr. Susmita Saha's lab.
 
 <div class="media-grid">
   <figure><a href="/images/media/ashoka2026-group1.jpg"><img src="/images/media/ashoka2026-group1.jpg" alt="Group photo in the courtyard"></a></figure>
@@ -93,7 +93,7 @@ Summer 2026, Ashoka University internship, Prof. Susmita Saha's lab.
 ## Photos: DCRUST Nano Research Laboratory
 
 <div class="media-grid">
-  <figure><a href="/images/media/dcrust-lab-ashok-kumar.jpg"><img src="/images/media/dcrust-lab-ashok-kumar.jpg" alt="With Prof. Ashok Kumar in the Nano Research Laboratory, DCRUST"></a><figcaption><b>With Prof. Ashok Kumar</b><br>Nano Research Laboratory, DCRUST, Murthal</figcaption></figure>
+  <figure><a href="/images/media/dcrust-lab-ashok-kumar.jpg"><img src="/images/media/dcrust-lab-ashok-kumar.jpg" alt="With Dr. Ashok Kumar in the Nano Research Laboratory, DCRUST"></a><figcaption><b>With Dr. Ashok Kumar</b><br>Nano Research Laboratory, DCRUST, Murthal</figcaption></figure>
 </div>
 
 ## Photos: earlier projects
