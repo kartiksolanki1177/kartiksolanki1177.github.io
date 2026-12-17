@@ -43,13 +43,6 @@ Projects – National Competition for Innovative Experiments in Physics (NCIEP)
 * **Sound of Moving Atoms (Magnetic Domains) – The Barkhausen Effect**: NCIEP-2024, 38th Annual National Convention of IAPT, Dharamshala. **Third Prize** (2024)
 * **Spectrometer to Analyse Emission of Light and Its Types**: NCIEP-2023, 37th Annual National Convention of IAPT, IIS University, Jaipur (Oct 2023)
 
-Honours and Awards
-======
-* **First Prize**, NCIEP-2026, 40th Annual National Convention of IAPT, Amity University, Noida (2026)
-* **Third Prize**, NCIEP-2024, 38th Annual National Convention of IAPT, Dharamshala (2024)
-* **First Position**, Paper Presentation, Ashoka Physics Student Symposium, Ashoka University (2024)
-* **Best Poster Award**, Physics Poster Presentation Competition, DCRUST (2024)
-
 Technical Skills
 ======
 * **Synthesis:** co-precipitation, ultrasonication, hydrothermal, sol–gel, electrodeposition, pulsed laser deposition, thermal evaporation
@@ -57,6 +50,13 @@ Technical Skills
 * **Electrochemistry:** cyclic voltammetry, supercapacitor electrode testing, cell discharge and exergy analysis, impedance spectroscopy
 * **Instrumentation:** Arduino data acquisition, CAD (Onshape), 3D printing, digital storage oscilloscope
 * **Software:** Python (Matplotlib), Origin, ImageJ, Arduino IDE
+
+Honours and Awards
+======
+* **First Prize**, NCIEP-2026, 40th Annual National Convention of IAPT, Amity University, Noida (2026)
+* **Third Prize**, NCIEP-2024, 38th Annual National Convention of IAPT, Dharamshala (2024)
+* **First Position**, Paper Presentation, Ashoka Physics Student Symposium, Ashoka University (2024)
+* **Best Poster Award**, Physics Poster Presentation Competition, DCRUST (2024)
 
 Education
 ======
