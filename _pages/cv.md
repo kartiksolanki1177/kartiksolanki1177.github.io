@@ -33,7 +33,7 @@ Research Experience
 * **Template-Assisted Electrodeposition of Magnetic CoFe Nanowires**, Summer 2026  
   Complex Magnetic Characterization Lab, Ashoka University, Sonipat · PI: Dr. Susmita Saha
 * **Dielectric Properties of PZT Thin Films vs. Temperature and Frequency**, May – Jul 2024  
-  DSKC Summer Research Intern, Miranda House, University of Delhi · PIs: Prof. M. Tomar, R. Gupta
+  DSKC Summer Research Intern, Miranda House, University of Delhi · PIs: Prof. M. Tomar, Dr. R. Gupta
 
 More detail on the [Research](/research/) page.
 
