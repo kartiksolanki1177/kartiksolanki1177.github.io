@@ -19,7 +19,7 @@ Electrochemical energy storage: electrode materials for batteries and supercapac
 * Published in [*Optical Materials* 182, 118658 (2027)](https://doi.org/10.1016/j.optmat.2026.118658).
 
 ### Mn–Zn ferrite/MWCNT nanocomposites: structural and dielectric properties
-*Nano Research Laboratory, DCRUST, Murthal · PI: [Prof. Ashok Kumar](https://scholar.google.com/citations?user=DF1Nk1IAAAAJ&hl=en&oi=sra) · Jun 2025 – 2026*
+*Nano Research Laboratory, DCRUST, Murthal · PI: [Prof. Ashok Kumar](https://scholar.google.com/citations?user=DF1Nk1IAAAAJ&hl=en&oi=sra) · Jan 2025 – 2026*
 
 * Mn<sub>0.7</sub>Zn<sub>0.3</sub>Fe<sub>2</sub>O<sub>4</sub>/MWCNT nanocomposites made by surfactant-assisted co-precipitation and ultrasonication.
 * Crystallite size fell from 8.22 to 7.45 nm, and the dielectric constant increased through Maxwell–Wagner interfacial polarisation from the conductive CNT network.

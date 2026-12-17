@@ -27,7 +27,7 @@ Research Experience
 * **Co–Cu Ferrite/MWCNT Nanocomposite Electrodes for Supercapacitors**, Jan 2025 – 2026  
   Nano Research Laboratory, DCRUST, Murthal · PI: Prof. Ashok Kumar  
   The CNT network raised the specific capacitance from 161.7 to 437.4 F g<sup>−1</sup>. My role: data curation. Published in *Optical Materials* [1].
-* **Mn–Zn Ferrite/MWCNT Nanocomposites: Structural and Dielectric Properties**, Jun 2025 – 2026  
+* **Mn–Zn Ferrite/MWCNT Nanocomposites: Structural and Dielectric Properties**, Jan 2025 – 2026  
   Nano Research Laboratory, DCRUST, Murthal · PI: Prof. Ashok Kumar  
   Crystallite size 8.22 → 7.45 nm; dielectric constant enhanced by interfacial polarisation. My role: methodology. Published in *Ceramics International* [2].
 * **Template-Assisted Electrodeposition of Magnetic CoFe Nanowires**, Summer 2026  
@@ -77,7 +77,8 @@ Memberships and Outreach
 
 Schools and Workshops
 ======
-* CCL Workshop, IIT Gandhinagar (attended twice), May and Sep 2024
+* CCL Workshop, IIT Gandhinagar, May 2024
+* CCL Workshop, IIT Gandhinagar, Sep 2024
 * National Workshop on Indian Astronomy, University of Delhi, Apr 2024
 * IEEE Ashoka Premiere STEM Fest, Ashoka University, Mar 2024
 * Seminar on Applications of Science for Society, Jawaharlal Nehru University, Oct 2023
