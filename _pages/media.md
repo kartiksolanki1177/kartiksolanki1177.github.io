@@ -14,8 +14,8 @@ Platinum Jubilee Conference on Sustainable Energy Technologies, Department of Ph
 <div class="media-grid">
   <figure><a href="/images/media/set2026-poster.jpg"><img src="/images/media/set2026-poster.jpg" alt="Poster presentation at SET-2026"></a><figcaption><b>Poster presentation</b><br>Co-Cu ferrite/MWCNT nanocomposites for supercapacitors</figcaption></figure>
   <figure><a href="/images/media/set2026-group.jpg"><img src="/images/media/set2026-group.jpg" alt="At the SET-2026 entrance"></a><figcaption><b>Conference entrance</b><br>With fellow participants</figcaption></figure>
-  <figure><a href="/images/media/set2026-delegate1.jpg"><img src="/images/media/set2026-delegate1.jpg" alt="With Prof. Ulrike Krewer"></a><figcaption><b>With Prof. Ulrike Krewer</b><br>Karlsruhe Institute of Technology (KIT)</figcaption></figure>
-  <figure><a href="/images/media/set2026-delegate2.jpg"><img src="/images/media/set2026-delegate2.jpg" alt="With Prof. Gil Goobes and Prof. Rafael Munoz"></a><figcaption><b>With Prof. Gil Goobes and Prof. Rafael Muñoz</b><br>Bar-Ilan University and ESPI</figcaption></figure>
+  <figure><a href="/images/media/set2026-delegate1.jpg"><img src="/images/media/set2026-delegate1.jpg" alt="With Prof. Ulrike Krewer"></a><figcaption><b>With Prof. Ulrike Krewer</b><br>Karlsruhe Institute of Technology (KIT), Germany</figcaption></figure>
+  <figure><a href="/images/media/set2026-delegate2.jpg"><img src="/images/media/set2026-delegate2.jpg" alt="With Prof. Gil Goobes and Prof. Rafael Munoz-Espi"></a><figcaption><b>With Prof. Gil Goobes and Prof. Rafael Muñoz-Espí</b><br>Bar-Ilan University and University of Valencia</figcaption></figure>
 </div>
 
 <figure class="media-wide">
