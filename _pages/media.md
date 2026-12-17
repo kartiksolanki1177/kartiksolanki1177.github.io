@@ -13,9 +13,9 @@ Platinum Jubilee Conference on Sustainable Energy Technologies, Department of Ph
 
 <div class="media-grid">
   <figure><a href="/images/media/set2026-poster.jpg"><img src="/images/media/set2026-poster.jpg" alt="Poster presentation at SET-2026"></a><figcaption><b>Poster presentation</b><br>Co-Cu ferrite/MWCNT nanocomposites for supercapacitors</figcaption></figure>
-  <figure><a href="/images/media/set2026-group.jpg"><img src="/images/media/set2026-group.jpg" alt="With Prof. Pothukuchi Harish, Prof. Venkata Sathish Akella and Prof. Ankit Tyagi at the SET-2026 entrance"></a><figcaption><b>With Prof. Pothukuchi Harish, Prof. Venkata Sathish Akella and Prof. Ankit Tyagi</b><br>IIT Jammu faculty, at the SET-2026 entrance</figcaption></figure>
+  <figure><a href="/images/media/set2026-group.jpg"><img src="/images/media/set2026-group.jpg" alt="With Dr. Pothukuchi Harish, Dr. Venkata Sathish Akella and Dr. Ankit Tyagi at the SET-2026 entrance"></a><figcaption><b>With Dr. Pothukuchi Harish, Dr. Venkata Sathish Akella and Dr. Ankit Tyagi</b><br>IIT Jammu faculty, at the SET-2026 entrance</figcaption></figure>
   <figure><a href="/images/media/set2026-delegate1.jpg"><img src="/images/media/set2026-delegate1.jpg" alt="With Prof. Ulrike Krewer"></a><figcaption><b>With Prof. Ulrike Krewer</b><br>Karlsruhe Institute of Technology (KIT), Germany</figcaption></figure>
-  <figure><a href="/images/media/set2026-delegate2.jpg"><img src="/images/media/set2026-delegate2.jpg" alt="With Prof. Gil Goobes and Prof. Rafael Munoz-Espi"></a><figcaption><b>With Prof. Gil Goobes and Prof. Rafael Muñoz-Espí</b><br>Bar-Ilan University and University of Valencia</figcaption></figure>
+  <figure><a href="/images/media/set2026-delegate2.jpg"><img src="/images/media/set2026-delegate2.jpg" alt="With Prof. Gil Goobes and Dr. Rafael Munoz-Espi"></a><figcaption><b>With Prof. Gil Goobes and Dr. Rafael Muñoz-Espí</b><br>Bar-Ilan University and University of Valencia</figcaption></figure>
 </div>
 
 <figure class="media-wide">
