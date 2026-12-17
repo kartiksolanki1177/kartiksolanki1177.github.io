@@ -7,6 +7,18 @@ author_profile: true
 
 Posters and photos from my research and competition projects. Click any image to see it full size.
 
+## SET-2026, IIT Kharagpur (December 2026)
+
+Platinum Jubilee Conference on Sustainable Energy Technologies, Department of Physics, IIT Kharagpur, 12-15 December 2026.
+
+<div class="media-grid">
+  <figure><a href="/images/media/set2026-poster.jpg"><img src="/images/media/set2026-poster.jpg" alt="Poster presentation at SET-2026"></a><figcaption><b>Poster presentation</b><br>Enhanced pseudocapacitive performance of cobalt-copper ferrite via an MWCNT conductive network for supercapacitors</figcaption></figure>
+  <figure><a href="/images/media/set2026-group.jpg"><img src="/images/media/set2026-group.jpg" alt="At the SET-2026 entrance"></a><figcaption><b>At the conference entrance</b><br>SET-2026, IIT Kharagpur, with fellow participants</figcaption></figure>
+  <figure><a href="/images/media/set2026-delegate1.jpg"><img src="/images/media/set2026-delegate1.jpg" alt="With a conference delegate"></a><figcaption><b>With a fellow delegate</b><br>SET-2026, IIT Kharagpur</figcaption></figure>
+  <figure><a href="/images/media/set2026-delegate2.jpg"><img src="/images/media/set2026-delegate2.jpg" alt="With two conference delegates"></a><figcaption><b>With fellow delegates</b><br>SET-2026, IIT Kharagpur</figcaption></figure>
+  <figure style="grid-column: span 2"><a href="/images/media/set2026-night.jpg"><img src="/images/media/set2026-night.jpg" alt="Conference group photo in the evening"></a><figcaption><b>Evening group photo</b><br>Participants in front of the illuminated IIT Kharagpur main building</figcaption></figure>
+</div>
+
 ## NCIEP-2026, First Prize: ceremony and press coverage
 
 <div class="media-grid">
