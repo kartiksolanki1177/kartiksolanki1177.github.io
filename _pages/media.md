@@ -26,13 +26,15 @@ Posters and photos from my research and competition projects. Click any image to
 
 ## Photos: Ashoka University internship (Summer 2026)
 
+Summer 2026, Ashoka University internship, Prof. Susmita Saha's lab.
+
 <div class="media-grid">
-  <figure><a href="/images/media/ashoka2026-group1.jpg"><img src="/images/media/ashoka2026-group1.jpg" alt="Group photo in the courtyard"></a><figcaption><b>Summer 2026, Ashoka University internship</b><br>Prof. Susmita Saha's lab<br>Group photo</figcaption></figure>
-  <figure><a href="/images/media/ashoka2026-group2.jpg"><img src="/images/media/ashoka2026-group2.jpg" alt="Group photo in the lab"></a><figcaption><b>Summer 2026, Ashoka University internship</b><br>Prof. Susmita Saha's lab<br>Group photo</figcaption></figure>
-  <figure><a href="/images/media/ashoka2026-bench.jpg"><img src="/images/media/ashoka2026-bench.jpg" alt="At the lab bench"></a><figcaption><b>Summer 2026, Ashoka University internship</b><br>Prof. Susmita Saha's lab<br>At the lab bench</figcaption></figure>
-  <figure><a href="/images/media/ashoka2026-cell.jpg"><img src="/images/media/ashoka2026-cell.jpg" alt="Three-electrode electrochemical cell"></a><figcaption><b>Summer 2026, Ashoka University internship</b><br>Prof. Susmita Saha's lab<br>Three-electrode electrochemical cell</figcaption></figure>
-  <figure><a href="/images/media/ashoka2026-electrode.jpg"><img src="/images/media/ashoka2026-electrode.jpg" alt="Electrode sample held in tweezers"></a><figcaption><b>Summer 2026, Ashoka University internship</b><br>Prof. Susmita Saha's lab<br>Electrode sample</figcaption></figure>
-  <figure><a href="/images/media/ashoka2026-sem.jpg"><img src="/images/media/ashoka2026-sem.jpg" alt="Scanning electron microscope image"></a><figcaption><b>Summer 2026, Ashoka University internship</b><br>Prof. Susmita Saha's lab<br>SEM image</figcaption></figure>
+  <figure><a href="/images/media/ashoka2026-group1.jpg"><img src="/images/media/ashoka2026-group1.jpg" alt="Group photo in the courtyard"></a></figure>
+  <figure><a href="/images/media/ashoka2026-group2.jpg"><img src="/images/media/ashoka2026-group2.jpg" alt="Group photo in the lab"></a></figure>
+  <figure><a href="/images/media/ashoka2026-bench.jpg"><img src="/images/media/ashoka2026-bench.jpg" alt="At the lab bench"></a></figure>
+  <figure><a href="/images/media/ashoka2026-cell.jpg"><img src="/images/media/ashoka2026-cell.jpg" alt="Three-electrode electrochemical cell"></a></figure>
+  <figure><a href="/images/media/ashoka2026-electrode.jpg"><img src="/images/media/ashoka2026-electrode.jpg" alt="Electrode sample held in tweezers"></a></figure>
+  <figure><a href="/images/media/ashoka2026-sem.jpg"><img src="/images/media/ashoka2026-sem.jpg" alt="Scanning electron microscope image"></a></figure>
 </div>
 
 ## Photos: multi-cell test assembly (NCIEP-2026)
