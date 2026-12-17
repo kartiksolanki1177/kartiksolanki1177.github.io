@@ -5,7 +5,7 @@ permalink: /contact/
 author_profile: true
 ---
 
-The best way to reach me is by email. I am happy to hear from researchers, labs and collaborators working on batteries, supercapacitors and energy-storage materials.
+The best way to reach me is by email. I am happy to hear from researchers, labs and collaborators working on batteries, supercapacitors and charge-storage materials.
 
 * Email: [kartiksolanki1177@gmail.com](mailto:kartiksolanki1177@gmail.com)
 * Institute email: [2026pph0025@iitjammu.ac.in](mailto:2026pph0025@iitjammu.ac.in)

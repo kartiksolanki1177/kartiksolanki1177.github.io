@@ -6,7 +6,7 @@ description: "Kartik Solanki is a physics graduate student at IIT Jammu research
 layout: home
 author_profile: false
 hero_title: "Kartik Solanki"
-hero_subtitle: "Battery and energy-storage materials research"
+hero_subtitle: "Battery and charge-storage materials research"
 affiliation: 'Graduate Student, Department of Physics, Indian Institute of Technology Jammu, Jammu, India'
 redirect_from: 
   - /about/

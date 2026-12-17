@@ -7,7 +7,7 @@ author_profile: true
 
 ## Research interests
 
-Electrochemical energy storage: electrode materials for batteries and supercapacitors; spinel ferrite and ferrite–carbon nanocomposites; cell fabrication, cycling and degradation; battery testing and instrumentation.
+Electrochemical charge storage: electrode materials for batteries and supercapacitors; spinel ferrite and ferrite–carbon nanocomposites; cell fabrication, cycling and degradation; battery testing and instrumentation.
 
 ## Research experience
 

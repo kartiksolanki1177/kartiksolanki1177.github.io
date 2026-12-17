@@ -14,7 +14,7 @@ Cobalt-engineered copper ferrite (Co<sub>0.5</sub>Cu<sub>0.5</sub>Fe<sub>2</sub>
 
 * **Structure:** single-phase cubic spinel; crystallite size fell from 16.87 nm to 14.89 nm with CNT addition, with the ferrite nanoparticles uniformly dispersed along the CNT framework.
 * **Magnetism:** soft magnetic behaviour; saturation magnetisation decreased from 31.87 to 26.01 emu g<sup>−1</sup>.
-* **Energy storage:** the optimised composite reached a specific capacitance of **437.4 F g<sup>−1</sup>** at 10 mV s<sup>−1</sup> in 6 M KOH, compared with 161.7 F g<sup>−1</sup> for the pristine ferrite, from combined pseudocapacitive and double-layer charge storage.
+* **Charge storage:** the optimised composite reached a specific capacitance of **437.4 F g<sup>−1</sup>** at 10 mV s<sup>−1</sup> in 6 M KOH, compared with 161.7 F g<sup>−1</sup> for the pristine ferrite, from combined pseudocapacitive and double-layer charge storage.
 
 **My contribution:** data curation.
 
