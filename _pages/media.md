@@ -90,6 +90,12 @@ Summer 2026, Ashoka University internship, Prof. Susmita Saha's lab.
   <figure><a href="/images/media/ashoka2026-sem.jpg"><img src="/images/media/ashoka2026-sem.jpg" alt="Scanning electron microscope image"></a></figure>
 </div>
 
+## Photos: DCRUST Nano Research Laboratory
+
+<div class="media-grid">
+  <figure><a href="/images/media/dcrust-lab-ashok-kumar.jpg"><img src="/images/media/dcrust-lab-ashok-kumar.jpg" alt="With Prof. Ashok Kumar in the Nano Research Laboratory, DCRUST"></a><figcaption><b>With Prof. Ashok Kumar</b><br>Nano Research Laboratory, DCRUST, Murthal</figcaption></figure>
+</div>
+
 ## Photos: earlier projects
 
 <div class="media-grid">
