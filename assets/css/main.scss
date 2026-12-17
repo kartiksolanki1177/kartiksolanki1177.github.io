@@ -316,3 +316,10 @@ body, .initial-content, #main { background: #ffffff; }
 .media-wide figcaption { font-size: 0.8em; line-height: 1.4; margin-top: 0.4em; }
 .media-grid { align-items: start; }
 .media-grid figcaption, .media-video figcaption, .media-wide figcaption { text-align: left; }
+
+/* Sticky footer: on short pages (e.g. Contact) keep the footer at the bottom of the window */
+html { height: 100%; }
+body { min-height: 100vh; display: flex; flex-direction: column; }
+#main { flex: 1 0 auto; width: 100%; }
+#main::after { content: ""; display: block; clear: both; }
+.page__footer { flex-shrink: 0; margin-top: auto; float: none; clear: both; width: 100%; }
