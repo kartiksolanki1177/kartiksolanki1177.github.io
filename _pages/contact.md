@@ -12,5 +12,5 @@ The best way to reach me is by email. I am happy to hear from researchers, labs 
 * LinkedIn: [linkedin.com/in/kartiksolanki1177](https://www.linkedin.com/in/kartiksolanki1177/)
 * Google Scholar: [Kartik Solanki](https://scholar.google.com/citations?user=aX-sKYkAAAAJ&hl=en)
 * Instagram: [@kartiksolanki_05](https://www.instagram.com/kartiksolanki_05/)
-* Mobile: [+91 87081 57259](tel:+918708157259)
+* Mobile: [+91 8708157259](tel:+918708157259)
 * Address: Department of Physics, Indian Institute of Technology Jammu, Jammu 181221, India
