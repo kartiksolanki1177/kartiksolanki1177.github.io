@@ -20,7 +20,7 @@ Electrochemical energy storage: electrode materials for batteries and supercapac
 * Under UV light, methylene blue degradation rose from 69.3% to **91.3%** in 90 min (k = 0.024 min<sup>−1</sup>). The CNTs carry electrons away and suppress recombination, which helps both charge storage and photocatalysis.
 * Published in [*Optical Materials* 182, 118658 (2027)](https://doi.org/10.1016/j.optmat.2026.118658).
 
-### High-performance Mn–Zn ferrite/MWCNT nanocomposites with coupled dielectric and photocatalytic functionalities
+### High-performance Mn–Zn Ferrite/MWCNT nanocomposites with coupled dielectric and photocatalytic functionalities
 *Nano Research Laboratory, DCRUST, Murthal · PI: [Prof. Ashok Kumar](https://scholar.google.com/citations?user=DF1Nk1IAAAAJ&hl=en&oi=sra) · Jan 2025 – 2026*
 
 * Mn<sub>0.7</sub>Zn<sub>0.3</sub>Fe<sub>2</sub>O<sub>4</sub>/MWCNT nanocomposites (5–15 wt% CNT) by surfactant-assisted co-precipitation and ultrasonication; studied by XRD, FTIR, HRTEM, EPR, VSM, UV–Vis and dielectric spectroscopy.
