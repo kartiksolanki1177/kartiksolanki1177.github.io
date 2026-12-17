@@ -22,12 +22,12 @@ See my [research](/research/), [projects](/projects/) and [CV](/cv/).
 Inside a battery electrode
 ------
 <div class="home-gallery">
-<a href="/blogs/#panel-a"><span class="fc" style="--x:4;--y:1.5;--w:27;--h:22.5"><img src="https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-020-15811-x/MediaObjects/41467_2020_15811_Fig2_HTML.png" alt="Battery cathode, X-ray CT volume" loading="lazy"></span></a>
-<a href="/blogs/#panel-b"><span class="fc" style="--x:35;--y:1.5;--w:27;--h:22.5"><img src="https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-020-15811-x/MediaObjects/41467_2020_15811_Fig2_HTML.png" alt="Segmented phases" loading="lazy"></span></a>
-<a href="/blogs/#panel-c"><span class="fc" style="--x:70;--y:1.5;--w:27;--h:22.5"><img src="https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-020-15811-x/MediaObjects/41467_2020_15811_Fig2_HTML.png" alt="Pore size map" loading="lazy"></span></a>
-<a href="/blogs/#panel-d"><span class="fc" style="--x:4;--y:28;--w:27;--h:22.5"><img src="https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-020-15811-x/MediaObjects/41467_2020_15811_Fig2_HTML.png" alt="Lithium-ion flux map" loading="lazy"></span></a>
-<a href="/blogs/#panel-e"><span class="fc" style="--x:35;--y:28;--w:27;--h:22.5"><img src="https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-020-15811-x/MediaObjects/41467_2020_15811_Fig2_HTML.png" alt="Individual particles" loading="lazy"></span></a>
-<a href="/blogs/#panel-f"><span class="fc" style="--x:70;--y:28;--w:27;--h:22.5"><img src="https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-020-15811-x/MediaObjects/41467_2020_15811_Fig2_HTML.png" alt="Particle shape and orientation" loading="lazy"></span></a>
+<a href="/blogs/"><span class="fc" style="--x:4;--y:1.5;--w:27;--h:22.5"><img src="https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-020-15811-x/MediaObjects/41467_2020_15811_Fig2_HTML.png" alt="Battery cathode, X-ray CT volume" loading="lazy"></span></a>
+<a href="/blogs/"><span class="fc" style="--x:35;--y:1.5;--w:27;--h:22.5"><img src="https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-020-15811-x/MediaObjects/41467_2020_15811_Fig2_HTML.png" alt="Segmented phases" loading="lazy"></span></a>
+<a href="/blogs/"><span class="fc" style="--x:70;--y:1.5;--w:27;--h:22.5"><img src="https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-020-15811-x/MediaObjects/41467_2020_15811_Fig2_HTML.png" alt="Pore size map" loading="lazy"></span></a>
+<a href="/blogs/"><span class="fc" style="--x:4;--y:28;--w:27;--h:22.5"><img src="https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-020-15811-x/MediaObjects/41467_2020_15811_Fig2_HTML.png" alt="Lithium-ion flux map" loading="lazy"></span></a>
+<a href="/blogs/"><span class="fc" style="--x:35;--y:28;--w:27;--h:22.5"><img src="https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-020-15811-x/MediaObjects/41467_2020_15811_Fig2_HTML.png" alt="Individual particles" loading="lazy"></span></a>
+<a href="/blogs/"><span class="fc" style="--x:70;--y:28;--w:27;--h:22.5"><img src="https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-020-15811-x/MediaObjects/41467_2020_15811_Fig2_HTML.png" alt="Particle shape and orientation" loading="lazy"></span></a>
 </div>
 <p class="home-gallery-note">X-ray nano-CT of a lithium-ion cathode (Lu et al., <em>Nature Communications</em>, 2020, CC BY 4.0). <a href="/blogs/">Read what each image shows</a>.</p>
 
