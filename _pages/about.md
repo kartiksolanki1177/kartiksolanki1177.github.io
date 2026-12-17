@@ -15,7 +15,7 @@ redirect_from:
 
 I'm **Kartik Solanki**, a graduate student in the [Department of Physics](https://iitjammu.ac.in/department/physics) at the [Indian Institute of Technology Jammu](https://www.iitjammu.ac.in/), working on electrochemical energy storage. I build and test multi-cell setups to compare electrode materials, and I'm interested in how those materials store charge and what it takes to turn a promising one into a cell that lasts.
 
-Before that, as an undergraduate physics major, I worked in [Prof. Ashok Kumar](https://scholar.google.com/citations?user=DF1Nk1IAAAAJ&hl=en&oi=sra)'s Nano Research Laboratory on spinel ferrite and ferrite–carbon nanotube nanocomposites for supercapacitor electrodes. This work has been published in *Ceramics International* and *Optical Materials*. In summer 2026, I worked with Prof. Susmita Saha at Ashoka University, growing CoFe nanowires by electrodeposition. My modular multi-cell test assembly with PC-based data acquisition won First Prize at NCIEP-2026.
+Before that, as an undergraduate physics major, I worked in [Prof. Ashok Kumar](https://scholar.google.com/citations?user=DF1Nk1IAAAAJ&hl=en&oi=sra)'s Nano Research Laboratory on spinel ferrite and ferrite–carbon nanotube nanocomposites for supercapacitor electrodes, studying their magnetic and electrochemical behaviour. In summer 2026, I worked with Prof. Susmita Saha at Ashoka University, growing CoFe nanowires by electrodeposition.
 
 See my [research](/research/), [projects](/projects/) and [CV](/cv/).
 
