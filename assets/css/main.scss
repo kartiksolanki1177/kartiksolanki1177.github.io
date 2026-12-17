@@ -311,3 +311,8 @@ body, .initial-content, #main { background: #ffffff; }
 .media-video video { width: 100%; border-radius: 4px; background: #000; }
 .media-video figcaption { font-size: 0.8em; line-height: 1.4; margin-top: 0.4em; }
 .media-clips img { height: auto; max-height: 420px; object-fit: contain; background: #fafafa; }
+.media-wide { margin: 0.5em 0 2em; max-width: 640px; }
+.media-wide img { width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px; }
+.media-wide figcaption { font-size: 0.8em; line-height: 1.4; margin-top: 0.4em; }
+.media-grid { align-items: start; }
+.media-grid figcaption, .media-video figcaption, .media-wide figcaption { text-align: left; }

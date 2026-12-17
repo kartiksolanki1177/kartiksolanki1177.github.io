@@ -12,12 +12,16 @@ Posters and photos from my research and competition projects. Click any image to
 Platinum Jubilee Conference on Sustainable Energy Technologies, Department of Physics, IIT Kharagpur, 12-15 December 2026.
 
 <div class="media-grid">
-  <figure><a href="/images/media/set2026-poster.jpg"><img src="/images/media/set2026-poster.jpg" alt="Poster presentation at SET-2026"></a><figcaption><b>Poster presentation</b><br>Enhanced pseudocapacitive performance of cobalt-copper ferrite via an MWCNT conductive network for supercapacitors</figcaption></figure>
-  <figure><a href="/images/media/set2026-group.jpg"><img src="/images/media/set2026-group.jpg" alt="At the SET-2026 entrance"></a><figcaption><b>At the conference entrance</b><br>SET-2026, IIT Kharagpur, with fellow participants</figcaption></figure>
-  <figure><a href="/images/media/set2026-delegate1.jpg"><img src="/images/media/set2026-delegate1.jpg" alt="With a conference delegate"></a><figcaption><b>With a fellow delegate</b><br>SET-2026, IIT Kharagpur</figcaption></figure>
-  <figure><a href="/images/media/set2026-delegate2.jpg"><img src="/images/media/set2026-delegate2.jpg" alt="With two conference delegates"></a><figcaption><b>With fellow delegates</b><br>SET-2026, IIT Kharagpur</figcaption></figure>
-  <figure style="grid-column: span 2"><a href="/images/media/set2026-night.jpg"><img src="/images/media/set2026-night.jpg" alt="Conference group photo in the evening"></a><figcaption><b>Evening group photo</b><br>Participants in front of the illuminated IIT Kharagpur main building</figcaption></figure>
+  <figure><a href="/images/media/set2026-poster.jpg"><img src="/images/media/set2026-poster.jpg" alt="Poster presentation at SET-2026"></a><figcaption><b>Poster presentation</b><br>Co-Cu ferrite/MWCNT nanocomposites for supercapacitors</figcaption></figure>
+  <figure><a href="/images/media/set2026-group.jpg"><img src="/images/media/set2026-group.jpg" alt="At the SET-2026 entrance"></a><figcaption><b>Conference entrance</b><br>With fellow participants</figcaption></figure>
+  <figure><a href="/images/media/set2026-delegate1.jpg"><img src="/images/media/set2026-delegate1.jpg" alt="With Prof. Ulrike Krewer"></a><figcaption><b>With Prof. Ulrike Krewer</b><br>Karlsruhe Institute of Technology (KIT)</figcaption></figure>
+  <figure><a href="/images/media/set2026-delegate2.jpg"><img src="/images/media/set2026-delegate2.jpg" alt="With Prof. Gil Goobes and Prof. Rafael Munoz"></a><figcaption><b>With Prof. Gil Goobes and Prof. Rafael Muñoz</b><br>Bar-Ilan University and ESPI</figcaption></figure>
 </div>
+
+<figure class="media-wide">
+  <a href="/images/media/set2026-night.jpg"><img src="/images/media/set2026-night.jpg" alt="Evening group photo at the Nehru Museum"></a>
+  <figcaption><b>Evening group photo</b><br>Nehru Museum, IIT Kharagpur, with fellow conference participants</figcaption>
+</figure>
 
 ## NCIEP-2026, First Prize: ceremony and press coverage
 
@@ -42,6 +46,19 @@ Platinum Jubilee Conference on Sustainable Energy Technologies, Department of Ph
 [LinkedIn (IIT Jammu)](https://www.linkedin.com/posts/iitjammu_kartik-solanki-x-iit-jammu-activity-7534594679158398977-umsQ) ·
 [Facebook (IIT Jammu)](https://www.facebook.com/IITJammuOfficial/posts/turning-an-innovative-idea-into-an-award-winning-experiment-kartik-solanki-a-mas/1767855471795494/) ·
 [X (IIT Jammu)](https://x.com/IITJammu/status/2128826706756767982)
+
+## Photos: multi-cell test assembly (NCIEP-2026)
+
+<div class="media-grid">
+  <figure><a href="/images/media/nciep2026-setup.jpg"><img src="/images/media/nciep2026-setup.jpg" alt="Experimental setup"></a><figcaption>Full experimental setup</figcaption></figure>
+  <figure><a href="/images/media/nciep2026-housings.jpg"><img src="/images/media/nciep2026-housings.jpg" alt="3D-printed housings"></a><figcaption>3D-printed 12-cell housings</figcaption></figure>
+  <figure><a href="/images/media/nciep2026-cad.jpg"><img src="/images/media/nciep2026-cad.jpg" alt="CAD model"></a><figcaption>CAD model (Onshape)</figcaption></figure>
+  <figure><a href="/images/media/nciep2026-electrodes.jpg"><img src="/images/media/nciep2026-electrodes.jpg" alt="Electrode materials"></a><figcaption>Electrode materials</figcaption></figure>
+  <figure><a href="/images/media/nciep2026-circuit.jpg"><img src="/images/media/nciep2026-circuit.jpg" alt="Load circuit and Arduino boards"></a><figcaption>Load circuit and Arduino Mega boards</figcaption></figure>
+  <figure><a href="/images/media/nciep2026-battery-a.jpg"><img src="/images/media/nciep2026-battery-a.jpg" alt="Battery A"></a><figcaption>Battery A under test</figcaption></figure>
+  <figure><a href="/images/media/nciep2026-battery-b.jpg"><img src="/images/media/nciep2026-battery-b.jpg" alt="Battery B"></a><figcaption>Battery B under test</figcaption></figure>
+  <figure><a href="/images/media/nciep2026-electrodes-before-after.jpg"><img src="/images/media/nciep2026-electrodes-before-after.jpg" alt="Electrodes before and after"></a><figcaption>Electrodes before and after discharge</figcaption></figure>
+</div>
 
 ## Posters
 
@@ -71,19 +88,6 @@ Summer 2026, Ashoka University internship, Prof. Susmita Saha's lab.
   <figure><a href="/images/media/ashoka2026-cell.jpg"><img src="/images/media/ashoka2026-cell.jpg" alt="Three-electrode electrochemical cell"></a></figure>
   <figure><a href="/images/media/ashoka2026-electrode.jpg"><img src="/images/media/ashoka2026-electrode.jpg" alt="Electrode sample held in tweezers"></a></figure>
   <figure><a href="/images/media/ashoka2026-sem.jpg"><img src="/images/media/ashoka2026-sem.jpg" alt="Scanning electron microscope image"></a></figure>
-</div>
-
-## Photos: multi-cell test assembly (NCIEP-2026)
-
-<div class="media-grid">
-  <figure><a href="/images/media/nciep2026-setup.jpg"><img src="/images/media/nciep2026-setup.jpg" alt="Experimental setup"></a><figcaption>Full experimental setup</figcaption></figure>
-  <figure><a href="/images/media/nciep2026-housings.jpg"><img src="/images/media/nciep2026-housings.jpg" alt="3D-printed housings"></a><figcaption>3D-printed 12-cell housings</figcaption></figure>
-  <figure><a href="/images/media/nciep2026-cad.jpg"><img src="/images/media/nciep2026-cad.jpg" alt="CAD model"></a><figcaption>CAD model (Onshape)</figcaption></figure>
-  <figure><a href="/images/media/nciep2026-electrodes.jpg"><img src="/images/media/nciep2026-electrodes.jpg" alt="Electrode materials"></a><figcaption>Electrode materials</figcaption></figure>
-  <figure><a href="/images/media/nciep2026-circuit.jpg"><img src="/images/media/nciep2026-circuit.jpg" alt="Load circuit and Arduino boards"></a><figcaption>Load circuit and Arduino Mega boards</figcaption></figure>
-  <figure><a href="/images/media/nciep2026-battery-a.jpg"><img src="/images/media/nciep2026-battery-a.jpg" alt="Battery A"></a><figcaption>Battery A under test</figcaption></figure>
-  <figure><a href="/images/media/nciep2026-battery-b.jpg"><img src="/images/media/nciep2026-battery-b.jpg" alt="Battery B"></a><figcaption>Battery B under test</figcaption></figure>
-  <figure><a href="/images/media/nciep2026-electrodes-before-after.jpg"><img src="/images/media/nciep2026-electrodes-before-after.jpg" alt="Electrodes before and after"></a><figcaption>Electrodes before and after discharge</figcaption></figure>
 </div>
 
 ## Photos: earlier projects
