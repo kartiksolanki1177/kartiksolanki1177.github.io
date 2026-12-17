@@ -4,7 +4,19 @@ title: "Blogs"
 author_profile: false
 ---
 
-<img class="blog-hero" src="/images/hero-energy.jpg?v=7" alt="Kartik Solanki: battery and energy-storage materials research">
+## Where the voltage comes from
+
+<div class="blog-entry blog-wide" id="energy-diagram">
+<img src="{{ site.baseurl }}/images/blog/energy-diagram.jpg?v=2" alt="Electrochemical energy diagram of a battery">
+<div>
+<h3>The electrochemical energy diagram</h3>
+<p>This is the energy-level picture made famous by Goodenough. It shows the electron energy level of each electrode (&mu;<sub>A</sub> for the anode, &mu;<sub>C</sub> for the cathode) and the electrolyte's stability window between its LUMO and HOMO levels. The gap between the two electrode levels is the cell voltage, <em>eV</em><sub>OC</sub>.</p>
+<p>It explains in one picture why a battery has the voltage it has, and why that voltage cannot exceed the window without the electrolyte breaking down. The thin green strip at the anode is the SEI, the layer that forms on it from the electrolyte.</p>
+<p class="blog-credit">Schematic drawn by me for this site; it is an illustration of the concept, not measured data.</p>
+</div>
+</div>
+
+<hr>
 
 ## Seeing inside a battery electrode
 
@@ -57,20 +69,6 @@ A battery electrode looks like a flat black coating, but under an X-ray nano-CT 
 <div>
 <h3>f. Shape, orientation and size</h3>
 <p>The shape, orientation and size of every particle, drawn together. Particles that are not spherical and not randomly oriented change how ions reach their surfaces, which is why the study goes on to look at sphericity and orientation (panels h and i of the original figure).</p>
-</div>
-</div>
-
-<hr>
-
-## Where the voltage comes from
-
-<div class="blog-entry blog-wide" id="energy-diagram">
-<img src="{{ site.baseurl }}/images/blog/energy-diagram.jpg?v=2" alt="Electrochemical energy diagram of a battery">
-<div>
-<h3>The electrochemical energy diagram</h3>
-<p>This is the energy-level picture made famous by Goodenough. It shows the electron energy level of each electrode (&mu;<sub>A</sub> for the anode, &mu;<sub>C</sub> for the cathode) and the electrolyte's stability window between its LUMO and HOMO levels. The gap between the two electrode levels is the cell voltage, <em>eV</em><sub>OC</sub>.</p>
-<p>It explains in one picture why a battery has the voltage it has, and why that voltage cannot exceed the window without the electrolyte breaking down. The thin green strip at the anode is the SEI, the layer that forms on it from the electrolyte.</p>
-<p class="blog-credit">Schematic drawn by me for this site; it is an illustration of the concept, not measured data.</p>
 </div>
 </div>
 
