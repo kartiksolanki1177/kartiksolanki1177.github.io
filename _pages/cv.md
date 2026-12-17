@@ -39,9 +39,9 @@ More detail on the [Research](/research/) page.
 
 Projects – National Competition for Innovative Experiments in Physics (NCIEP)
 ======
-* **Development of a Modular Multi-Cell Test Assembly and PC-Based Data Acquisition System for Electrochemical Exergy Storage Studies**: NCIEP-2026, 40th Annual National Convention of IAPT, Amity University, Noida. **First Prize** (Oct 2026)
-* **Sound of Moving Atoms (Magnetic Domains) – The Barkhausen Effect**: NCIEP-2024, 38th Annual National Convention of IAPT, Dharamshala. **Third Prize** (2024)
-* **Spectrometer to Analyse Emission of Light and Its Types**: NCIEP-2023, 37th Annual National Convention of IAPT, IIS University, Jaipur (Oct 2023)
+* **Development of a Modular Multi-Cell Test Assembly and PC-Based Data Acquisition System for Electrochemical Exergy Storage Studies**: NCIEP-2026, 40th Annual National Convention of IAPT, Amity University, Noida. **First Prize** (Jul – Oct 2026)
+* **Sound of Moving Atoms (Magnetic Domains) – The Barkhausen Effect**: NCIEP-2024, 38th Annual National Convention of IAPT, Dharamshala. **Third Prize** (Jul – Oct 2024)
+* **Spectrometer to Analyse Emission of Light and Its Types**: NCIEP-2023, 37th Annual National Convention of IAPT, IIS University, Jaipur (Jul – Oct 2023)
 
 Technical Skills
 ======
