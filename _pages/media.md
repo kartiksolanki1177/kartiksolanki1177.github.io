@@ -24,6 +24,30 @@ Posters and photos from my research and competition projects. Click any image to
   </figure>
 </div>
 
+## NCIEP-2026, First Prize: ceremony and press coverage
+
+<div class="media-grid">
+  <figure><a href="/images/media/nciep2026-award.jpg"><img src="/images/media/nciep2026-award.jpg" alt="Receiving the First Prize at NCIEP-2026"></a><figcaption><b>Receiving the First Prize</b><br>NCIEP-2026, Indian Association of Physics Teachers (IAPT), Amity University, Noida, October 2026</figcaption></figure>
+  <figure><a href="/images/media/nciep2026-demo1.jpg"><img src="/images/media/nciep2026-demo1.jpg" alt="Explaining the multi-cell test assembly to visitors"></a><figcaption><b>Presenting the project</b><br>Modular multi-cell test assembly, NCIEP-2026</figcaption></figure>
+  <figure><a href="/images/media/nciep2026-demo2.jpg"><img src="/images/media/nciep2026-demo2.jpg" alt="Demonstrating the multi-cell test assembly"></a><figcaption><b>Demonstrating the setup</b><br>Multi-cell test assembly and data acquisition, NCIEP-2026</figcaption></figure>
+</div>
+
+<figure class="media-video">
+  <video controls preload="metadata" poster="/images/media/nciep2026-ceremony-poster.jpg" src="/images/media/nciep2026-ceremony.mp4"></video>
+  <figcaption><b>Award ceremony</b><br>Recording of the NCIEP-2026 prize distribution, F2 Auditorium, Amity University, Noida</figcaption>
+</figure>
+
+<div class="media-grid media-clips">
+  <figure><a href="/images/media/press-punjab-kesari.jpg"><img src="/images/media/press-punjab-kesari.jpg" alt="Punjab Kesari, Sonipat edition, 2 December 2026"></a><figcaption><b>Punjab Kesari</b>, Sonipat edition, 2 December 2026, page 3<br>"Kartik first in the National Innovative Physics Experiment Competition"</figcaption></figure>
+  <figure><a href="/images/media/press-hindi-clipping.jpg"><img src="/images/media/press-hindi-clipping.jpg" alt="Hindi newspaper clipping about the First Prize"></a><figcaption><b>Newspaper coverage</b> (Hindi)<br>"Kartik Solanki wins First Prize" at NCIEP-2026</figcaption></figure>
+</div>
+
+**Also featured by IIT Jammu and on Instagram:**
+[Instagram post](https://www.instagram.com/p/DghrdAxFLiv/) ·
+[LinkedIn (IIT Jammu)](https://www.linkedin.com/posts/iitjammu_kartik-solanki-x-iit-jammu-activity-7534594679158398977-umsQ) ·
+[Facebook (IIT Jammu)](https://www.facebook.com/IITJammuOfficial/posts/turning-an-innovative-idea-into-an-award-winning-experiment-kartik-solanki-a-mas/1767855471795494/) ·
+[X (IIT Jammu)](https://x.com/IITJammu/status/2128826706756767982)
+
 ## Photos: Ashoka University internship (Summer 2026)
 
 Summer 2026, Ashoka University internship, Prof. Susmita Saha's lab.

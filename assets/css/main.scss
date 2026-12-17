@@ -307,3 +307,7 @@ body, .initial-content, #main { background: #ffffff; }
 .kh-hero__img { width: 100%; max-width: 860px; height: auto; display: inline-block; }
 .kh-band__name { font-family: $kh-head-font; font-size: 2.2em; line-height: 1.15; font-weight: 500; margin: 0 0 0.15em; color: #000000; }
 .kh-band__tagline { font-family: $kh-text-font; font-size: 1.05em; margin: 0 0 0.7em; color: #444444; }
+.media-video { margin: 1.4em 0; max-width: 640px; }
+.media-video video { width: 100%; border-radius: 4px; background: #000; }
+.media-video figcaption { font-size: 0.8em; line-height: 1.4; margin-top: 0.4em; }
+.media-clips img { height: auto; max-height: 420px; object-fit: contain; background: #fafafa; }
