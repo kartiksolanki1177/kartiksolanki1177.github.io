@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-<p><a class="btn btn--inverse" href="/files/Kartik_Solanki_CV.pdf?v=20261218w"><i class="fas fa-file-pdf" aria-hidden="true"></i> Download CV (PDF)</a></p>
+<p><a class="btn btn--inverse" href="/files/Kartik_Solanki_CV.pdf?v=20261218x"><i class="fas fa-file-pdf" aria-hidden="true"></i> Download CV (PDF)</a></p>
 
 Research Interests
 ======
@@ -73,8 +73,8 @@ Technical Skills
 
 Honours and Awards
 ======
-* **First Prize**, NCIEP-2026, 40th Annual National Convention of IAPT, Amity University, Noida (2026)
-* **Third Prize**, NCIEP-2024, 38th Annual National Convention of IAPT, Dharamshala (2024)
+* **First Prize**, National Competition for Innovative Experiments in Physics (NCIEP-2026), Amity University, Noida (2026)
+* **Third Prize**, National Competition for Innovative Experiments in Physics (NCIEP-2024), Dharamshala (2024)
 * **First Position**, Paper Presentation, Ashoka Physics Student Symposium, Ashoka University (2024)
 * **Best Poster Award**, Physics Poster Presentation Competition, DCRUST (2024)
 
