@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-<p><a class="btn btn--inverse" href="/files/Kartik_Solanki_CV.pdf?v=20261218z"><i class="fas fa-file-pdf" aria-hidden="true"></i> Download CV (PDF)</a></p>
+<p><a class="btn btn--inverse" href="/files/Kartik_Solanki_CV.pdf?v=20261219a"><i class="fas fa-file-pdf" aria-hidden="true"></i> Download CV (PDF)</a></p>
 
 Research Interests
 ======
@@ -59,7 +59,7 @@ Projects – National Competition for Innovative Experiments in Physics (NCIEP)
     * Fed the coil signal to speakers via a class-D amplifier (audible crackle) and to an oscilloscope (Barkhausen noise).
     * Gave direct evidence of magnetic domains as a low-cost teaching demo; the same noise can flag thin-film damage.
 * **Spectrometer to Analyse Emission of Light and Its Types**: NCIEP-2023, 37th Annual National Convention of IAPT, Jaipur (Jul – Oct 2023)
-    * Webcam (IR filter removed) with a DVD diffraction grating at 30° in a slit box, read with Theremino software.
+    * Webcam (IR filter removed) and DVD grating in a slit box; angle tuned from 30° by trial and error for the best spectrum.
     * Compared incandescent (continuous, large infrared share), fluorescent (sharp peaks), 9 W LED and sunlight spectra.
     * Demonstrated dielectric-breakdown emission with a Jacob's ladder (microwave-oven transformer, about 2000 V).
 

@@ -10,7 +10,7 @@ Also awarded **First Position** (paper presentation) at the Ashoka Physics Stude
 ## The setup
 
 * A webcam with its infrared filter removed, with a **diffraction grating taken from a DVD** glued in front.
-* The webcam is mounted at 30° inside a box with a narrow entrance slit.
+* The webcam sits inside a box with a narrow entrance slit; its angle started at 30° and was tuned by trial and error to get the best spectrum image.
 * Spectra are recorded and analysed with the **Theremino Spectrometer** software.
 
 ## What it showed
