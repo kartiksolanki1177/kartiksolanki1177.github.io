@@ -11,14 +11,14 @@ main:
   - title: "Projects"
     url: /projects/
 
-  - title: "CV"
-    url: /cv/
-
   - title: "Talks"
     url: /talks/
 
   - title: "Blogs"
     url: /blogs/
+
+  - title: "CV"
+    url: /cv/
 
   - title: "Media"
     url: /media/
