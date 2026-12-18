@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-<p><a class="btn btn--inverse" href="/files/Kartik_Solanki_CV.pdf?v=20261218p"><i class="fas fa-file-pdf" aria-hidden="true"></i> Download CV (PDF)</a></p>
+<p><a class="btn btn--inverse" href="/files/Kartik_Solanki_CV.pdf?v=20261218q"><i class="fas fa-file-pdf" aria-hidden="true"></i> Download CV (PDF)</a></p>
 
 Research Interests
 ======
@@ -37,7 +37,7 @@ Research Experience
 * **Template-Assisted Electrodeposition of Magnetic CoFe Nanowires**, Summer 2026  
   [Complex Magnetic Characterization Lab](https://susmitamagnonics.weebly.com/), Ashoka University, Sonipat · PI: [Dr. Susmita Saha](https://scholar.google.com/citations?user=tdt8h_oAAAAJ)  
     * Prepared a Co–Fe sulphate electrolyte (0.1 M CoSO<sub>4</sub>, 0.1 M FeSO<sub>4</sub>, 0.04 M H<sub>3</sub>BO<sub>3</sub>, pH 3) and set up the three-electrode cell (Ag/AgCl reference, Pt counter electrode).
-    * Electrodeposited CoFe nanowires in Ta-coated polycarbonate templates over the given potential window (−1.5 to 1 V, 30 mV s<sup>−1</sup>, 10 cycles), then dissolved the template (dichloromethane, isopropanol) onto silicon for FESEM.
+    * Electrodeposited CoFe nanowires in Ta-coated polycarbonate templates over a potential window (−1.5 to 1 V, 30 mV s<sup>−1</sup>, 10 cycles), then dissolved the template (dichloromethane, isopropanol) onto silicon for FESEM.
     * Measured mean diameter **136 nm** (155 wires; SD 23 nm) and length **1.86 µm** (87 wires; aspect ratio ≈ 14) by FESEM and ImageJ; confirmed Co–Fe composition by EDX and wire formation and ferromagnetism from in-plane versus out-of-plane VSM loops.
 * **Dielectric Properties of PZT Thin Films vs. Temperature and Frequency**, May – Jul 2024  
   Semiconductor Material and Devices Fabrication Lab, Miranda House, University of Delhi · PIs: [Prof. M. Tomar](https://scholar.google.com/citations?user=ICuUI3YAAAAJ), [Dr. R. Gupta](https://scholar.google.com/citations?user=I7LxgecAAAAJ)  
