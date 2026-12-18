@@ -9,7 +9,7 @@ Funded by I2EDC, Innovation Centre, IIT Jammu.
 
 ## What I built
 
-A modular test assembly for studying electrochemical exergy storage. Two 3D-printed housings hold **24 cells**, each a different electrode combination (aluminium, copper, nickel, magnesium, zinc, brass and graphite, in different shapes and sizes) in the same electrolyte. Two **Arduino Mega 2560** boards read every cell on its own analog channel, and a **Python** program records and analyses the data, so the system works as a simple battery management system.
+A modular test assembly for studying electrochemical exergy storage. Two 3D-printed housings hold **24 cells**, each a different electrode combination (aluminium, copper, nickel, magnesium, zinc, brass and graphite, in different shapes and sizes) in the same electrolyte (NaCl and vinegar). Two **Arduino Mega 2560** boards read every cell on its own analog channel, and a **Python** program records and analyses the data, so the system works as a simple battery management system.
 
 * **Modular multi-cell assembly:** each housing tests 12 electrode combinations at once.
 * **Synchronised loading:** a single jumper switches all loads (22 Ω, 100 Ω, 330 Ω) at the same instant, so cells can be compared fairly.
