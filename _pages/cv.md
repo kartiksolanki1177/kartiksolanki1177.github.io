@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-<p><a class="btn btn--inverse" href="/files/Kartik_Solanki_CV.pdf?v=20261218d"><i class="fas fa-file-pdf" aria-hidden="true"></i> Download CV (PDF)</a></p>
+<p><a class="btn btn--inverse" href="/files/Kartik_Solanki_CV.pdf?v=20261218e"><i class="fas fa-file-pdf" aria-hidden="true"></i> Download CV (PDF)</a></p>
 
 Research Interests
 ======
@@ -73,12 +73,6 @@ Conference Presentations
     {% include archive-single-talk-cv.html  %}
   {% endfor %}</ul>
 
-Memberships and Outreach
-======
-* Student Member (awarded), The Electrochemical Society (ECS), Nov 2026 – present
-* Member, International Association of Physics Students (IAPS); volunteer, IAPS School Day
-* Member, Raman Physical Society, DCRUST
-
 Schools and Workshops
 ======
 * CCL Workshop, IIT Gandhinagar, May 2024
@@ -90,3 +84,9 @@ Schools and Workshops
 * ICTS Summer Course “Fascinating World of Flows”, International Centre for Theoretical Sciences, Jun 2023
 * CII Global Science, Research and Innovation Summit, IIT Delhi, May 2023
 * CERN–Solvay Education Programme (online), Mar 2023
+
+Memberships and Outreach
+======
+* Student Member (awarded), The Electrochemical Society (ECS), Nov 2026 – present
+* Member, International Association of Physics Students (IAPS); volunteer, IAPS School Day
+* Member, Raman Physical Society, DCRUST
