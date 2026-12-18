@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-<p><a class="btn btn--inverse" href="/files/Kartik_Solanki_CV.pdf?v=20261218e"><i class="fas fa-file-pdf" aria-hidden="true"></i> Download CV (PDF)</a></p>
+<p><a class="btn btn--inverse" href="/files/Kartik_Solanki_CV.pdf?v=20261218f"><i class="fas fa-file-pdf" aria-hidden="true"></i> Download CV (PDF)</a></p>
 
 Research Interests
 ======
@@ -26,14 +26,24 @@ Research Experience
 ======
 * **Magnetic and Electrochemical Properties of Spinel Ferrite-CNT Nanocomposites for Energy and Environmental Applications**, Jan 2025 – 2026  
   Nano Research Laboratory, DCRUST, Murthal · PI: [Dr. Ashok Kumar](https://scholar.google.com/citations?user=DF1Nk1IAAAAJ)  
-  Co<sub>0.5</sub>Cu<sub>0.5</sub>Fe<sub>2</sub>O<sub>4</sub>/MWCNT nanocomposites (5–15 wt% CNT). Specific capacitance rose from 161.7 to 437.4 F g<sup>−1</sup>; methylene blue photodegradation rose from 69.3% to 91.3% in 90 min. Published in *Optical Materials* [1].
+    * Synthesised Co<sub>0.5</sub>Cu<sub>0.5</sub>Fe<sub>2</sub>O<sub>4</sub>/MWCNT nanocomposites (5, 10, 15 wt% CNT) by co-precipitation and ultrasonication; XRD, HRTEM/SAED, FTIR and VSM confirmed a single-phase cubic spinel with 14–17 nm particles on the CNT network, crystallite size 16.87 → 14.89 nm and M<sub>s</sub> 31.87 → 26.01 emu g<sup>−1</sup>.
+    * Raised specific capacitance **2.7×**, from 161.7 to **437.4 F g<sup>−1</sup>** (10 mV s<sup>−1</sup>, 6 M KOH), through combined pseudocapacitive and double-layer storage (cyclic voltammetry).
+    * Increased methylene blue photodegradation from 69.3% to **91.3%** in 90 min (k: 0.011 → 0.024 min<sup>−1</sup>) and cut the electrical energy per order from 37.7 to 9.0 kWh m<sup>−3</sup>. Published in *Optical Materials* [1].
 * **High-performance Mn–Zn Ferrite/MWCNT Nanocomposites with Coupled Dielectric and Photocatalytic Functionalities**, Jan 2025 – 2026  
   Nano Research Laboratory, DCRUST, Murthal · PI: [Dr. Ashok Kumar](https://scholar.google.com/citations?user=DF1Nk1IAAAAJ)  
-  Mn<sub>0.7</sub>Zn<sub>0.3</sub>Fe<sub>2</sub>O<sub>4</sub>/MWCNT nanocomposites. Crystallite size 8.22 → 7.45 nm; dielectric constant enhanced by interfacial polarisation; methylene blue photodegradation rose from 51.7% to 86.7%. Published in *Ceramics International* [2].
+    * Synthesised Mn<sub>0.7</sub>Zn<sub>0.3</sub>Fe<sub>2</sub>O<sub>4</sub> by surfactant-assisted co-precipitation and integrated carboxyl-functionalised MWCNTs (5, 10, 15 wt%) by ultrasonication; XRD and HRTEM showed 10–16 nm particles well dispersed in the CNT framework, with crystallite size 8.22 → 7.45 nm.
+    * Tuned magnetic, optical and dielectric response: coercivity down to 18.3 Oe (soft magnetic), band gap widened 2.27 → 2.95 eV, and dielectric constant and AC conductivity enhanced by Maxwell–Wagner interfacial polarisation (VSM, UV–Vis, dielectric spectroscopy).
+    * Raised methylene blue photodegradation from 51.7% to **86.7%** in 90 min (k: 0.007 → 0.018 min<sup>−1</sup>) and cut the electrical energy per order 6.6×, from 94.5 to 14.2 kWh m<sup>−3</sup>. Published in *Ceramics International* [2].
 * **Template-Assisted Electrodeposition of Magnetic CoFe Nanowires**, Summer 2026  
-  Complex Magnetic Characterization Lab, Ashoka University, Sonipat · PI: [Dr. Susmita Saha](https://scholar.google.com/citations?user=tdt8h_oAAAAJ)
+  Complex Magnetic Characterization Lab, Ashoka University, Sonipat · PI: [Dr. Susmita Saha](https://scholar.google.com/citations?user=tdt8h_oAAAAJ)  
+    * Prepared a Co–Fe sulphate electrolyte (0.1 M CoSO<sub>4</sub>, 0.1 M FeSO<sub>4</sub>, 0.04 M H<sub>3</sub>BO<sub>3</sub>, pH 3) and used cyclic voltammetry (30 mV s<sup>−1</sup>, −1.5 to 1 V, 10 cycles; Ag/AgCl reference, Pt counter electrode) to set the deposition potential.
+    * Electrodeposited CoFe nanowires in Ta-coated polycarbonate templates, then dissolved the template (dichloromethane, isopropanol) onto silicon for FESEM.
+    * Measured mean diameter **136 nm** (155 wires; SD 23 nm) and length **1.86 µm** (87 wires; aspect ratio ≈ 14) by FESEM and ImageJ; confirmed Co–Fe composition by EDX and wire formation and ferromagnetism from in-plane versus out-of-plane VSM loops.
 * **Dielectric Properties of PZT Thin Films vs. Temperature and Frequency**, May – Jul 2024  
-  DSKC Summer Research Intern, Miranda House, University of Delhi · PIs: [Prof. M. Tomar](https://scholar.google.com/citations?user=ICuUI3YAAAAJ), [Dr. R. Gupta](https://scholar.google.com/citations?user=I7LxgecAAAAJ)
+  DSKC Summer Research Intern, Miranda House, University of Delhi · PIs: [Prof. M. Tomar](https://scholar.google.com/citations?user=ICuUI3YAAAAJ), [Dr. R. Gupta](https://scholar.google.com/citations?user=I7LxgecAAAAJ)  
+    * Fabricated PZT thin films by pulsed laser deposition, with evaporated Au dot contacts (top) on a Ni bottom electrode.
+    * Measured capacitance, loss, impedance and I–V (Keysight analyser) over 308–523 K and up to ~1 MHz.
+    * Derived dielectric constant, tan δ and AC conductivity (Origin): dielectric constant 90.07 and tan δ = 0.23 at 373 K, 201 Hz.
 
 More detail on the [Research](/research/) page.
 
