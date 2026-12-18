@@ -77,9 +77,9 @@ Platinum Jubilee Conference on Sustainable Energy Technologies, Department of Ph
   </figure>
 </div>
 
-## Photos: Ashoka University internship (Summer 2026)
+## Photos: Ashoka University internship (May – Jul 2026)
 
-Summer 2026, Ashoka University internship, Dr. Susmita Saha's lab.
+May – Jul 2026, Ashoka University internship, Dr. Susmita Saha's lab.
 
 <div class="media-grid">
   <figure><a href="/images/media/ashoka2026-group1.jpg"><img src="/images/media/ashoka2026-group1.jpg" alt="Group photo in the courtyard"></a></figure>

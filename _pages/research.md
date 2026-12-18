@@ -29,7 +29,7 @@ Electrochemical charge storage: electrode materials for batteries and supercapac
 * Published in [*Ceramics International* 52, 45023–45035 (2026)](https://doi.org/10.1016/j.ceramint.2026.07.376).
 
 ### Synthesis and characterization of magnetic nanowires
-*[Complex Magnetic Characterization Lab](https://susmitamagnonics.weebly.com/), Ashoka University, Sonipat · PI: [Dr. Susmita Saha](https://www.ashoka.edu.in/profile/susmita-saha/) ([Google Scholar](https://scholar.google.com/citations?user=tdt8h_oAAAAJ&hl=en)) · Summer 2026*
+*[Complex Magnetic Characterization Lab](https://susmitamagnonics.weebly.com/), Ashoka University, Sonipat · PI: [Dr. Susmita Saha](https://www.ashoka.edu.in/profile/susmita-saha/) ([Google Scholar](https://scholar.google.com/citations?user=tdt8h_oAAAAJ&hl=en)) · May – Jul 2026*
 
 * Electrodeposited CoFe nanowires in polycarbonate templates, over a potential window (−1.5 to 1 V, 30 mV s<sup>−1</sup>).
 * Measured a mean diameter of about 136 nm and length of about 1.86 µm (FESEM, ImageJ); confirmed the composition by EDX and the magnetic anisotropy by in-plane and out-of-plane VSM.

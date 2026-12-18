@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-<p><a class="btn btn--inverse" href="/files/Kartik_Solanki_CV.pdf?v=20261218u"><i class="fas fa-file-pdf" aria-hidden="true"></i> Download CV (PDF)</a></p>
+<p><a class="btn btn--inverse" href="/files/Kartik_Solanki_CV.pdf?v=20261218v"><i class="fas fa-file-pdf" aria-hidden="true"></i> Download CV (PDF)</a></p>
 
 Research Interests
 ======
@@ -34,7 +34,7 @@ Research Experience
     * Synthesised Mn<sub>0.7</sub>Zn<sub>0.3</sub>Fe<sub>2</sub>O<sub>4</sub> by surfactant-assisted co-precipitation and integrated carboxyl-functionalised MWCNTs (5, 10, 15 wt%) by ultrasonication; XRD and HRTEM showed 10–16 nm particles well dispersed in the CNT framework, with crystallite size 8.22 → 7.45 nm.
     * Tuned magnetic, optical and dielectric response: coercivity down to 18.3 Oe (soft magnetic), band gap widened 2.27 → 2.95 eV, and dielectric constant and AC conductivity enhanced by Maxwell–Wagner interfacial polarisation (VSM, UV–Vis, dielectric spectroscopy).
     * Raised methylene blue photodegradation from 51.7% to **86.7%** in 90 min (k: 0.007 → 0.018 min<sup>−1</sup>) and cut the electrical energy per order 6.6×, from 94.5 to 14.2 kWh m<sup>−3</sup>. Published in *Ceramics International* [2].
-* **Synthesis and Characterization of Magnetic Nanowires**, Summer 2026  
+* **Synthesis and Characterization of Magnetic Nanowires**, May – Jul 2026  
   [Complex Magnetic Characterization Lab](https://susmitamagnonics.weebly.com/), Ashoka University, Sonipat · PI: [Dr. Susmita Saha](https://scholar.google.com/citations?user=tdt8h_oAAAAJ)  
     * Prepared a Co–Fe sulphate electrolyte (0.1 M CoSO<sub>4</sub>, 0.1 M FeSO<sub>4</sub>, 0.04 M H<sub>3</sub>BO<sub>3</sub>, pH 3) and set up the three-electrode cell (Ag/AgCl reference, Pt counter electrode).
     * Synthesised CoFe nanowires by electrodeposition in Ta-coated polycarbonate templates over a potential window (−1.5 to 1 V, 30 mV s<sup>−1</sup>, 10 cycles), then dissolved the template (dichloromethane, isopropanol) onto silicon for FESEM.
