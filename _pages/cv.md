@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-<p><a class="btn btn--inverse" href="/files/Kartik_Solanki_CV.pdf?v=20261218j"><i class="fas fa-file-pdf" aria-hidden="true"></i> Download CV (PDF)</a></p>
+<p><a class="btn btn--inverse" href="/files/Kartik_Solanki_CV.pdf?v=20261218k"><i class="fas fa-file-pdf" aria-hidden="true"></i> Download CV (PDF)</a></p>
 
 Research Interests
 ======
@@ -85,8 +85,8 @@ Conference Presentations
 
 Schools and Workshops
 ======
-* CCL Workshop, IIT Gandhinagar, May 2024
 * CCL Workshop, IIT Gandhinagar, Sep 2024
+* CCL Workshop, IIT Gandhinagar, May 2024
 * National Workshop on Indian Astronomy, University of Delhi, Apr 2024
 * IEEE Ashoka Premiere STEM Fest, Ashoka University, Mar 2024
 * Seminar on Applications of Science for Society, Jawaharlal Nehru University, Oct 2023
