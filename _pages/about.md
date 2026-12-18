@@ -7,7 +7,7 @@ layout: home
 author_profile: false
 hero_title: "Kartik Solanki"
 hero_subtitle: "Battery and charge-storage materials research"
-affiliation: 'Graduate Student, Department of Physics, Indian Institute of Technology Jammu, India'
+affiliation: 'Graduate Student, Department of Physics, Indian Institute of Technology Jammu, Jammu, India'
 redirect_from: 
   - /about/
   - /about.html
