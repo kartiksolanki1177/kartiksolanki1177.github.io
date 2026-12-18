@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-<p><a class="btn btn--inverse" href="/files/Kartik_Solanki_CV.pdf?v=20261219b"><i class="fas fa-file-pdf" aria-hidden="true"></i> Download CV (PDF)</a></p>
+<p><a class="btn btn--inverse" href="/files/Kartik_Solanki_CV.pdf?v=20261219c"><i class="fas fa-file-pdf" aria-hidden="true"></i> Download CV (PDF)</a></p>
 
 Research Interests
 ======
