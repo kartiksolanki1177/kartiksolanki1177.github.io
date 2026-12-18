@@ -26,7 +26,7 @@ Electrochemical charge storage: electrode materials for batteries and supercapac
 * Mn<sub>0.7</sub>Zn<sub>0.3</sub>Fe<sub>2</sub>O<sub>4</sub>/MWCNT nanocomposites (5–15 wt% CNT) by surfactant-assisted co-precipitation and ultrasonication; studied by XRD, FTIR, HRTEM, EPR, VSM, UV–Vis and dielectric spectroscopy.
 * Crystallite size fell from 8.22 to 7.45 nm, the band gap widened from 2.27 to 2.95 eV, and the dielectric constant increased through Maxwell–Wagner interfacial polarisation.
 * Methylene blue degradation rose from 51.7% to **86.7%** (k = 0.018 min<sup>−1</sup>), with the electrical energy per order falling from 94.5 to 14.2 kWh m<sup>−3</sup>.
-* Published in [*Ceramics International* (2026)](https://doi.org/10.1016/j.ceramint.2026.07.376).
+* Published in [*Ceramics International* 52, 45023–45035 (2026)](https://doi.org/10.1016/j.ceramint.2026.07.376).
 
 ### Synthesis and characterization of magnetic nanowires
 *[Complex Magnetic Characterization Lab](https://susmitamagnonics.weebly.com/), Ashoka University, Sonipat · PI: [Dr. Susmita Saha](https://www.ashoka.edu.in/profile/susmita-saha/) ([Google Scholar](https://scholar.google.com/citations?user=tdt8h_oAAAAJ&hl=en)) · Summer 2026*
