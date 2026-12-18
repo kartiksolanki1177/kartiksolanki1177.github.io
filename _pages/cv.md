@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-<p><a class="btn btn--inverse" href="/files/Kartik_Solanki_CV.pdf?v=20261218v"><i class="fas fa-file-pdf" aria-hidden="true"></i> Download CV (PDF)</a></p>
+<p><a class="btn btn--inverse" href="/files/Kartik_Solanki_CV.pdf?v=20261218w"><i class="fas fa-file-pdf" aria-hidden="true"></i> Download CV (PDF)</a></p>
 
 Research Interests
 ======
@@ -50,7 +50,7 @@ More detail on the [Research](/research/) page.
 Projects – National Competition for Innovative Experiments in Physics (NCIEP)
 ======
 * **Development of a Modular Multi-Cell Test Assembly and PC-Based Data Acquisition System for Electrochemical Exergy Storage Studies**: NCIEP-2026, 40th Annual National Convention of IAPT, Amity University, Noida. **First Prize** (Jul – Oct 2026)
-    * Designed in Onshape and 3D-printed two 12-cell housings: 24 cells with Al, Cu, Ni, Mg, Zn, brass and graphite electrodes in varied shapes and sizes in a common electrolyte, so 12 electrode combinations are tested at once.
+    * Designed in Onshape and 3D-printed two 12-cell housings (24 cells) covering 12 electrode combinations of Al, Cu, Ni, Mg, Zn, brass and graphite in varied shapes and sizes, in a common electrolyte.
     * Built the data acquisition: two Arduino Mega 2560 boards read every cell on its own analog channel and a Python program logs the voltages in real time, working as a simple battery management system.
     * Measured open-circuit voltage and voltage under synchronised 22, 100 and 330 Ω loads (one jumper switches all loads together), deriving internal resistance, exergy and Ragone (energy versus power) plots. Funded by I2EDC, IIT Jammu.
     * Showed that cell voltage is set by electrode material, not geometry; that voltage lost under load largely recovers (kinetic, not permanent, losses); that a lower-voltage cell can deliver more exergy at lower internal resistance; and that power peaks when load equals internal resistance.
