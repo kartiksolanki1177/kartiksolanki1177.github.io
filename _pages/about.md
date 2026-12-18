@@ -17,7 +17,7 @@ I'm **Kartik Solanki**, a graduate student in the [Department of Physics](https:
 
 As an undergraduate physics major, I worked in [Dr. Ashok Kumar](https://scholar.google.com/citations?user=DF1Nk1IAAAAJ&hl=en&oi=sra)'s Nano Research Laboratory on spinel ferrite and ferrite–carbon nanotube nanocomposites for supercapacitor electrodes, studying their magnetic and electrochemical behaviour. From May to July 2026, I worked with [Dr. Susmita Saha](https://scholar.google.com/citations?user=tdt8h_oAAAAJ&hl=en) at Ashoka University, growing CoFe nanowires by electrodeposition.
 
-See my [research](/research/), [projects](/projects/) and [CV](/cv/).
+See my [research](/research/), [publications](/publications/) and [CV](/cv/).
 
 Inside a battery electrode
 ------
