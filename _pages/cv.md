@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-<p><a class="btn btn--inverse" href="/files/Kartik_Solanki_CV.pdf?v=20261218g"><i class="fas fa-file-pdf" aria-hidden="true"></i> Download CV (PDF)</a></p>
+<p><a class="btn btn--inverse" href="/files/Kartik_Solanki_CV.pdf?v=20261218h"><i class="fas fa-file-pdf" aria-hidden="true"></i> Download CV (PDF)</a></p>
 
 Research Interests
 ======
@@ -40,7 +40,7 @@ Research Experience
     * Electrodeposited CoFe nanowires in Ta-coated polycarbonate templates (10 cycles at 30 mV s<sup>−1</sup>, −1.5 to 1 V; Ag/AgCl reference, Pt counter electrode), then dissolved the template (dichloromethane, isopropanol) onto silicon for FESEM.
     * Measured mean diameter **136 nm** (155 wires; SD 23 nm) and length **1.86 µm** (87 wires; aspect ratio ≈ 14) by FESEM and ImageJ; confirmed Co–Fe composition by EDX and wire formation and ferromagnetism from in-plane versus out-of-plane VSM loops.
 * **Dielectric Properties of PZT Thin Films vs. Temperature and Frequency**, May – Jul 2024  
-  DSKC Summer Research Intern, Miranda House, University of Delhi · PIs: [Prof. M. Tomar](https://scholar.google.com/citations?user=ICuUI3YAAAAJ), [Dr. R. Gupta](https://scholar.google.com/citations?user=I7LxgecAAAAJ)  
+  Semiconductor Material and Devices Fabrication Lab, Miranda House, University of Delhi · PIs: [Prof. M. Tomar](https://scholar.google.com/citations?user=ICuUI3YAAAAJ), [Dr. R. Gupta](https://scholar.google.com/citations?user=I7LxgecAAAAJ)  
     * Fabricated PZT thin films by pulsed laser deposition, with evaporated Au dot contacts (top) on a Ni bottom electrode.
     * Measured capacitance, loss, impedance and I–V (Keysight analyser) over 308–523 K and up to ~1 MHz.
     * Derived dielectric constant, tan δ and AC conductivity (Origin): dielectric constant 90.07 and tan δ = 0.23 at 373 K, 201 Hz.

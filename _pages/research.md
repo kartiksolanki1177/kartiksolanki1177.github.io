@@ -35,7 +35,7 @@ Electrochemical charge storage: electrode materials for batteries and supercapac
 * Measured a mean diameter of about 136 nm and length of about 1.86 µm (FESEM, ImageJ); confirmed the composition by EDX and the magnetic anisotropy by in-plane and out-of-plane VSM.
 
 ### Dielectric properties of PZT thin films vs. temperature and frequency
-*DSKC Summer Research Intern, Miranda House, University of Delhi · PIs: [Prof. M. Tomar](https://scholar.google.com/citations?user=ICuUI3YAAAAJ&hl=en&oi=ao), [Dr. R. Gupta](https://scholar.google.com/citations?user=I7LxgecAAAAJ&hl=en&oi=ao) · May – Jul 2024*
+*Semiconductor Material and Devices Fabrication Lab, Miranda House, University of Delhi · PIs: [Prof. M. Tomar](https://scholar.google.com/citations?user=ICuUI3YAAAAJ&hl=en&oi=ao), [Dr. R. Gupta](https://scholar.google.com/citations?user=I7LxgecAAAAJ&hl=en&oi=ao) · May – Jul 2024*
 
 * Characterised pulsed-laser-deposited PZT thin films by impedance spectroscopy (308–523 K) and I–V measurements: dielectric constant 90.07 and tan δ = 0.23 at 373 K and 201 Hz.
 * [Download the poster (PDF)](/files/pzt-dskc-poster.pdf)
