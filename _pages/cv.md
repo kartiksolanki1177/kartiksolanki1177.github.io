@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-<p><a class="btn btn--inverse" href="/files/Kartik_Solanki_CV.pdf?v=20261218k"><i class="fas fa-file-pdf" aria-hidden="true"></i> Download CV (PDF)</a></p>
+<p><a class="btn btn--inverse" href="/files/Kartik_Solanki_CV.pdf?v=20261218m"><i class="fas fa-file-pdf" aria-hidden="true"></i> Download CV (PDF)</a></p>
 
 Research Interests
 ======
@@ -18,7 +18,7 @@ Electrochemical charge storage: electrode materials for batteries and supercapac
 Publications
 ======
 1. Reenu, Aayushi, H. Kumari, S. Chahal, Jaimal, **K. Solanki**, Mahak, A. Kumar, “Magnetic and electrochemical properties of spinel ferrite-CNT nanocomposites for energy and environmental applications,” *Optical Materials* **182**, 118658 (2027). [doi:10.1016/j.optmat.2026.118658](https://doi.org/10.1016/j.optmat.2026.118658)
-2. Reenu, H. Kumari, Neha, Jaimal, S. Chahal, L. Phor, **Kartik**†, P. Kumar, A. Kumar, “High-performance Mn–Zn ferrite/MWCNT nanocomposites with coupled dielectric and photocatalytic functionalities,” *Ceramics International* **52**, 45023–45035 (2026). [doi:10.1016/j.ceramint.2026.07.376](https://doi.org/10.1016/j.ceramint.2026.07.376)
+2. Reenu, H. Kumari, Neha, Jaimal, S. Chahal, L. Phor, **Kartik**†, P. Kumar, A. Kumar, “High-performance Mn–Zn ferrite/MWCNT nanocomposites with coupled dielectric and photocatalytic functionalities,” *Ceramics International* (2026). [doi:10.1016/j.ceramint.2026.07.376](https://doi.org/10.1016/j.ceramint.2026.07.376)
 
 <small>† Legal name: Kartik Solanki. This paper was published under my former single name, <i>Kartik</i>.</small>
 
