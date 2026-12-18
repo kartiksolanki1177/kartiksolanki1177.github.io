@@ -5,7 +5,7 @@
 {% include comments-providers/scripts.html %}
 
 <script>
-  /* Open every link in a new tab (same-page #anchors, mailto: and tel: links are left alone). */
+  /* Open every link in a new tab (menu links, same-page #anchors, mailto: and tel: links are left alone). */
   (function () {
     function fix() {
       var links = document.querySelectorAll('a[href]');
@@ -13,6 +13,7 @@
         var a = links[i], h = a.getAttribute('href');
         if (!h || /^(mailto:|tel:|javascript:)/i.test(h)) continue;
         if (h.charAt(0) === '#') continue;
+        if (a.closest('.masthead')) continue; /* menu links (Home, Research, ...) stay in the same tab */
         try {
           var u = new URL(a.href, location.href);
           if (u.origin === location.origin && u.pathname === location.pathname && u.hash) continue;
