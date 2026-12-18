@@ -28,7 +28,7 @@ Electrochemical charge storage: electrode materials for batteries and supercapac
 * Methylene blue degradation rose from 51.7% to **86.7%** (k = 0.018 min<sup>−1</sup>), with the electrical energy per order falling from 94.5 to 14.2 kWh m<sup>−3</sup>.
 * Published in [*Ceramics International* (2026)](https://doi.org/10.1016/j.ceramint.2026.07.376).
 
-### Template-assisted electrodeposition of magnetic CoFe nanowires
+### Synthesis and characterization of magnetic nanowires
 *[Complex Magnetic Characterization Lab](https://susmitamagnonics.weebly.com/), Ashoka University, Sonipat · PI: [Dr. Susmita Saha](https://www.ashoka.edu.in/profile/susmita-saha/) ([Google Scholar](https://scholar.google.com/citations?user=tdt8h_oAAAAJ&hl=en)) · Summer 2026*
 
 * Electrodeposited CoFe nanowires in polycarbonate templates, over a potential window (−1.5 to 1 V, 30 mV s<sup>−1</sup>).
