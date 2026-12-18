@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-<p><a class="btn btn--inverse" href="/files/Kartik_Solanki_CV.pdf?v=20261218n"><i class="fas fa-file-pdf" aria-hidden="true"></i> Download CV (PDF)</a></p>
+<p><a class="btn btn--inverse" href="/files/Kartik_Solanki_CV.pdf?v=20261218p"><i class="fas fa-file-pdf" aria-hidden="true"></i> Download CV (PDF)</a></p>
 
 Research Interests
 ======
@@ -98,5 +98,5 @@ Schools and Workshops
 Memberships and Outreach
 ======
 * Student Member (awarded), The Electrochemical Society (ECS), Nov 2026 – present
-* Member, International Association of Physics Students (IAPS); volunteer, IAPS School Day
-* Member, Raman Physical Society, DCRUST
+* Member, International Association of Physics Students (IAPS); volunteer, IAPS School Day, Jun 2024 – present
+* Member, Raman Physical Society, DCRUST, Jul 2023 – Jul 2026
