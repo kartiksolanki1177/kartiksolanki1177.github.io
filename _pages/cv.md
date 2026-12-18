@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-<p><a class="btn btn--inverse" href="/files/Kartik_Solanki_CV.pdf?v=20261218c"><i class="fas fa-file-pdf" aria-hidden="true"></i> Download CV (PDF)</a></p>
+<p><a class="btn btn--inverse" href="/files/Kartik_Solanki_CV.pdf?v=20261218d"><i class="fas fa-file-pdf" aria-hidden="true"></i> Download CV (PDF)</a></p>
 
 Research Interests
 ======
@@ -44,7 +44,7 @@ Projects – National Competition for Innovative Experiments in Physics (NCIEP)
     * Showed that cell voltage is set by electrode material, not geometry; that voltage lost under load largely recovers (kinetic, not permanent, losses); and that a lower-voltage cell can deliver more exergy when its internal resistance is lower.
 * **Sound of Moving Atoms (Magnetic Domains) – The Barkhausen Effect**: NCIEP-2024, 38th Annual National Convention of IAPT, Dharamshala. **Third Prize** (Jul – Oct 2024)
     * Coil (130 g copper wire on PVC pipe, soft-iron core) feeding a class-D amplifier and speakers: moving neodymium magnets make domain jumps audible, and an oscilloscope shows the Barkhausen noise directly.
-* **Spectrometer to Analyse Emission of Light and Its Types**: NCIEP-2023, 37th Annual National Convention of IAPT, IIS University, Jaipur (Jul – Oct 2023)
+* **Spectrometer to Analyse Emission of Light and Its Types**: NCIEP-2023, 37th Annual National Convention of IAPT, Jaipur (Jul – Oct 2023)
     * Spectrometer from a webcam (IR filter removed) and a DVD diffraction grating in a slit box; Theremino software compared incandescent (continuous, large infrared share), fluorescent and LED (sharp peaks) light and sunlight.
 
 Technical Skills

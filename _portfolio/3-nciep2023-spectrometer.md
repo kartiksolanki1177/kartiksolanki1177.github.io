@@ -1,10 +1,10 @@
 ---
 title: "Spectrometer to Analyse Emission of Light and Its Types"
-excerpt: "NCIEP-2023, 37th Annual National Convention of IAPT, IIS University, Jaipur (October 2023).<br/>A spectrometer built from household materials to compare how different light sources emit.<br/><img src='/images/media/spectrometer-setup.jpg' alt='Home-built spectrometer' style='max-width:420px;margin-top:8px;'>"
+excerpt: "NCIEP-2023, 37th Annual National Convention of IAPT, Jaipur (October 2023).<br/>A spectrometer built from household materials to compare how different light sources emit.<br/><img src='/images/media/spectrometer-setup.jpg' alt='Home-built spectrometer' style='max-width:420px;margin-top:8px;'>"
 collection: portfolio
 ---
 
-National Competition for Innovative Experiments in Physics (NCIEP-2023), 37th Annual National Convention of the Indian Association of Physics Teachers (IAPT), IIS University, Jaipur, October 2023.
+National Competition for Innovative Experiments in Physics (NCIEP-2023), 37th Annual National Convention of the Indian Association of Physics Teachers (IAPT), Jaipur, October 2023.
 Also awarded **First Position** (paper presentation) at the Ashoka Physics Student Symposium and the **Best Poster Award** at DCRUST in 2024.
 
 ## The setup
