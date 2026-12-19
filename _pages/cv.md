@@ -9,11 +9,11 @@ redirect_from:
 
 {% include base_path %}
 
-<p><a class="btn btn--inverse" href="/files/Kartik_Solanki_CV.pdf?v=20261219d"><i class="fas fa-file-pdf" aria-hidden="true"></i> Download CV (PDF)</a></p>
+<p><a class="btn btn--inverse" href="/files/Kartik_Solanki_CV.pdf?v=20261219e"><i class="fas fa-file-pdf" aria-hidden="true"></i> Download CV (PDF)</a></p>
 
 Research Interests
 ======
-Electrochemical charge storage: electrode materials for batteries and supercapacitors; spinel ferrite and ferrite–carbon nanocomposites; cell fabrication, cycling and degradation; battery testing and instrumentation.
+Electrochemical charge storage: electrode materials for batteries and supercapacitors; spinel ferrites and ferrite–carbon nanocomposites; cell fabrication, cycling and degradation; battery testing and instrumentation.
 
 Publications
 ======
