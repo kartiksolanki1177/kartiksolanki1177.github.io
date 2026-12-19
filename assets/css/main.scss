@@ -336,5 +336,6 @@ html, body { max-width: 100%; overflow-x: hidden; }
 .greedy-nav button.hidden { display: none; }
 @media (max-width: 1023px) {
   .greedy-nav button { position: absolute; right: 0; top: 0; z-index: 1000; }
-  .page__content img, .page__content table, .page__content pre { max-width: 100%; }
+  .page__content table, .page__content pre { max-width: 100%; }
+  .page__content .fc img { max-width: none; }
 }
