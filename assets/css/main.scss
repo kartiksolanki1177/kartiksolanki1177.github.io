@@ -326,3 +326,15 @@ body { min-height: 100vh; display: flex; flex-direction: column; }
 
 .blog-hero { display: block; width: 100%; max-width: 860px; height: auto; margin: 0 auto 1.2em; }
 .kh-hero a { display: inline-block; }
+
+/* Mobile: never let content push the page wider than the screen, so the menu (3-line) button stays visible on every page */
+html, body { max-width: 100%; overflow-x: hidden; }
+.author__urls li { white-space: normal; }
+.author__urls-wrapper, .author__urls { max-width: 100%; }
+.greedy-nav { min-width: 0; width: 100%; }
+.greedy-nav button { display: block; }
+.greedy-nav button.hidden { display: none; }
+@media (max-width: 1023px) {
+  .greedy-nav button { position: absolute; right: 0; top: 0; z-index: 1000; }
+  .page__content img, .page__content table, .page__content pre { max-width: 100%; }
+}
