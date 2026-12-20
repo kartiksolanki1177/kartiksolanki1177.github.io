@@ -347,3 +347,10 @@ html, body { max-width: 100%; overflow-x: hidden; }
   .greedy-nav button, .greedy-nav button.hidden { display: block !important; visibility: visible !important; }
   .greedy-nav .hidden-links .mobile-dup { display: block; }
 }
+
+/* Desktop-site mode on phones/tablets (768-1100px): tighten the menu spacing so every item fits and no 3-line button is needed */
+@media (min-width: 768px) and (max-width: 1100px) {
+  .greedy-nav a { margin: 0 0.55rem; }
+  .greedy-nav .visible-links li:first-child a { margin-left: 0; }
+  .masthead__menu-item--lg { padding-right: 0.8em; }
+}
