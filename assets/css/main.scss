@@ -344,6 +344,6 @@ html, body { max-width: 100%; overflow-x: hidden; }
 .mobile-dup { display: none; }
 @media (max-width: 1023px) {
   .greedy-nav .visible-links li:not(.persist) { display: none !important; }
-  .greedy-nav button, .greedy-nav button.hidden { display: block !important; }
+  .greedy-nav button, .greedy-nav button.hidden { display: block !important; visibility: visible !important; }
   .greedy-nav .hidden-links .mobile-dup { display: block; }
 }
