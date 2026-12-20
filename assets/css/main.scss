@@ -334,7 +334,7 @@ html, body { max-width: 100%; overflow-x: hidden; }
 .greedy-nav { min-width: 0; width: 100%; }
 .greedy-nav button { display: block; }
 .greedy-nav button.hidden { display: none; }
-@media (max-width: 1023px) {
+@media (max-width: 767px) {
   .greedy-nav button { position: absolute; right: 0; top: 0; z-index: 1000; }
   .page__content table, .page__content pre { max-width: 100%; }
   .page__content .fc img { max-width: none; }
@@ -342,7 +342,7 @@ html, body { max-width: 100%; overflow-x: hidden; }
 
 /* Mobile: every menu page (Research included) lives in the 3-line dropdown; only the name stays in the bar */
 .mobile-dup { display: none; }
-@media (max-width: 1023px) {
+@media (max-width: 767px) {
   .greedy-nav .visible-links li:not(.persist) { display: none !important; }
   .greedy-nav button, .greedy-nav button.hidden { display: block !important; visibility: visible !important; }
   .greedy-nav .hidden-links .mobile-dup { display: block; }
