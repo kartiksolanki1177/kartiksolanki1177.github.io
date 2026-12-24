@@ -93,7 +93,7 @@ May – Jul 2026, Ashoka University internship, Dr. Susmita Saha's lab.
 ## Photos: DCRUST Nano Research Laboratory
 
 <div class="media-grid">
-  <figure><a href="/images/media/dcrust-lab-ashok-kumar.jpg"><img src="/images/media/dcrust-lab-ashok-kumar.jpg" alt="With Dr. Ashok Kumar in the Nano Research Laboratory, DCRUST"></a><figcaption><b>With Dr. Ashok Kumar</b><br>Nano Research Laboratory, DCRUST, Murthal</figcaption></figure>
+  <figure><a href="/images/media/dcrust-lab-ashok-kumar.jpg?v=2"><img src="/images/media/dcrust-lab-ashok-kumar.jpg?v=2" alt="With Dr. Ashok Kumar in the Nano Research Laboratory, DCRUST"></a><figcaption><b>With Dr. Ashok Kumar</b><br>Nano Research Laboratory, DCRUST, Murthal</figcaption></figure>
 </div>
 
 ## Photos: earlier projects
