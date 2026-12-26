@@ -22,7 +22,7 @@
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (d) {
       if (d && d.count) {
-        document.getElementById('visitor-count').textContent = ' \u00b7 ' + d.count + ' visits';
+        document.getElementById('visitor-count').textContent = ' \u00b7 ' + String(d.count).replace(/[^0-9]/g, '') + ' visits';
       }
     })
     .catch(function () {});
